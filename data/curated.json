@@ -267,6 +267,12 @@
       "note": "反广告插件",
       "repo": "dsh-external/dsh-anti-ads"
     },
+    "dsh-api": {
+      "category": "agent",
+      "keep": true,
+      "note": "AI 网关：一次站点登录就把任意 OpenAI 兼容中转站接成 DSH 的原生模型入口，自动签发可用令牌、同步模型与单价和上下文窗口，额度、用量、充值、诊断同屏",
+      "repo": "pscly/dsh-api"
+    },
     "dsh-artifact": {
       "category": "data",
       "note": "文件交付协议：send_artifact 工具，任意客户端可渲染",
