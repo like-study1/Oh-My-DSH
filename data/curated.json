@@ -798,6 +798,11 @@
       "note": "市场插件：快速集成 DSH 插件",
       "repo": "Toukaiteio/dsh-plugin-installer"
     },
+    "dsh-plugin-release-skill": {
+      "category": "agent",
+      "note": "把 DSH 插件发布全流程（发布前检查、npm 发包、GitHub Release、社区市场 PR、失败续跑）做成技能，随 bundle 注册 ctx.skills",
+      "repo": "yichen-x32/dsh-plugin-release-skill"
+    },
     "dsh-plugin-writing-guard": {
       "category": "agent",
       "note": "论文写作守卫：本地正则检测修改过程残留、防御性写作与 AI 写作痕迹（破折号滥用、不是X而是Y、LLM 高频词、三连排比）；writing_audit / writing_rules 工具，论文写入后增量自动审计（仅反馈新增/已解决问题）",
