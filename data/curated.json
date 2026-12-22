@@ -1793,6 +1793,12 @@
       "category": "devtools",
       "note": "记录插件版本与 profile 配置快照，在 DSH 无法启动时通过独立恢复页回退到已知可用配置。",
       "keep": true
+    },
+    "dsh-plugin-bullmodel": {
+      "repo": "BullModel/dsh-plugin-bullmodel",
+      "category": "eco",
+      "note": "OpenAI/Anthropic 兼容多模型网关插件，附无 Key 实时比价与 $1 预算模拟工具",
+      "keep": true
     }
   },
   "manual": [
