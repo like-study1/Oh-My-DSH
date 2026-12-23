@@ -1,45 +1,45 @@
 # 📦 Oh-My-DSH 插件目录 · PLUGINS.md
 
-> 由 [`scripts/sync_plugins.py`](scripts/sync_plugins.py) 自动生成 · 更新于 2026-12-23 03:20（北京时间）
+> 由 [`scripts/sync_plugins.py`](scripts/sync_plugins.py) 自动生成 · 更新于 2026-12-23 08:29（北京时间）
 
-精选条目 **2144** · 生态快照 **2000** 个 `dsh-plugin` 仓库 · 总 Star **2489615**
+精选条目 **2144** · 生态快照 **2000** 个 `dsh-plugin` 仓库 · 总 Star **2490480**
 
 | 插件 | 类型 | 活跃 | 语言 | ⭐ | 说明 |
 |---|---|---|---|---|---|
 
-## 📡 消息通讯（237）
+## 📡 消息通讯（236）
 
 *Telegram / 微信 / QQ / 飞书等远程渠道、通知与分享*
 
 | 插件 | 类型 | 活跃 | 语言 | ⭐ | 说明 |
 |---|---|---|---|---|---|
-| [archify](https://github.com/tt-a1i/archify) | 渠道 | 🟢 活跃 | JavaScript | 113351 | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types… |
-| [open-design](https://github.com/nexu-io/open-design) | 渠道 | 🟢 活跃 | TypeScript | 113118 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prot… |
-| [EverOS](https://github.com/EverMind-AI/EverOS) | 渠道 | 🟢 活跃 | Python | 14133 | Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, an… |
+| [archify](https://github.com/tt-a1i/archify) | 渠道 | 🟢 活跃 | JavaScript | 113401 | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types… |
+| [open-design](https://github.com/nexu-io/open-design) | 渠道 | 🟢 活跃 | TypeScript | 113133 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prot… |
+| [EverOS](https://github.com/EverMind-AI/EverOS) | 渠道 | 🟢 活跃 | Python | 14134 | Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, an… |
 | [DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) | 渠道 | 🟢 活跃 | JavaScript | 7715 | DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。QQ弹弹，支持拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用，建议直接喊来… |
-| [loopx](https://github.com/loopx-project/loopx) | 渠道 | 🟢 活跃 | Python | 6888 | The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results acro… |
+| [loopx](https://github.com/loopx-project/loopx) | 渠道 | 🟢 活跃 | Python | 6889 | The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results acro… |
 | [dsh-im](https://github.com/xmanrui/dsh-im) | 渠道 | 🟢 活跃 | JavaScript | 4180 | 通过扫码或机器人凭据把IM机器人接入DeepSeek Harness（支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord和WhatsApp）。 Connect I… |
 | [dsh-pocket](https://github.com/shaobeichen/dsh-pocket) | 渠道 | 🟢 活跃 | JavaScript | 3400 | 把 DeepSeek Harness 装进你的口袋：电脑上跑 dsh web，手机扫码即同步访问（局域网 + 公网，实时同屏）Put DeepSeek Harness in your pocke… |
-| [dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) | 渠道 | 🟢 活跃 | TypeScript | 3224 | 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-pr… |
+| [dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) | 渠道 | 🟢 活跃 | TypeScript | 3226 | 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-pr… |
 | [memmy-agent](https://github.com/MemTensor/memmy-agent) | 渠道 | 🟢 活跃 | TypeScript | 2415 | 🍙  A personal AI agent & local memory hub for all AI agents, gives every AI one shared, fully con… |
 | [dsh-voice-ai-girlfriend](https://github.com/beiyege-01/dsh-voice-ai-girlfriend) | 渠道 | 🟡 关注 | TypeScript | 1175 | 语音 AI 女友（Voice AI girlfriend for DeepSeek Harness）：Whisper 语音输入 + Qwen3-TTS 声音克隆 + 句子级流式朗读 + 数字人动… |
-| [dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) | 渠道 | 🟢 活跃 | JavaScript | 1077 | AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay … |
+| [dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) | 渠道 | 🟢 活跃 | JavaScript | 1078 | AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay … |
 | [api-relay-audit](https://github.com/toby-bridges/api-relay-audit) | 渠道 | 🟢 活跃 | Python | 943 | Local security audit for AI API relays and LLM proxies: detects prompt injection, model substitut… |
 | [dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) | 渠道 | 🟢 活跃 | JavaScript | 932 | 🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace +… |
 | [Wegent](https://github.com/wecode-ai/Wegent) | 渠道 | 🟢 活跃 | Rust | 908 | Plan, build, and deliver with an open-source, self-hostable AI workspace for coding, collaboratio… |
 | [dsh-aurabot](https://github.com/aureth-labs/dsh-aurabot) | 渠道 | 🟢 活跃 | TypeScript | 874 | 运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。 |
 | [dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) | 渠道 | 🟢 活跃 | JavaScript | 868 | Cost tracking for DeepSeek Harness: session and model costs, token usage, budgets, provider balan… |
-| [acryl](https://github.com/acryldev/acryl) | 渠道 | 🟢 活跃 | TypeScript | 863 | ACRYL (Agent Context Relay Yielding Lifecycles) is a platform for agentic apps: build them with a… |
+| [acryl](https://github.com/acryldev/acryl) | 渠道 | 🟢 活跃 | TypeScript | 864 | ACRYL (Agent Context Relay Yielding Lifecycles) is a platform for agentic apps: build them with a… |
 | [agent-qa](https://github.com/vostride/agent-qa) | 渠道 | 🟢 活跃 | TypeScript | 845 | Open-source self-improving QA agent for software teams. A test harness with memory. Write tests i… |
 | [dsh-marktext](https://github.com/Roland0511/dsh-marktext) | 渠道 | 🟢 活跃 | JavaScript | 741 | MarkText (muya) WYSIWYG Markdown editor for the DeepSeek Harness right sidebar |
 | [MuseAI](https://github.com/yejiming/MuseAI) | 渠道 | 🟡 关注 | TypeScript | 740 | 创建你的 AI 角色，进入你的故事世界。和角色聊天、冒险、穿书，让每一次互动都留下羁绊（支持 DeepSeek Harness 插件，欢迎使用） |
 | [dsh-qqbot](https://github.com/tencent-connect/dsh-qqbot) | 渠道 | 🟢 活跃 | TypeScript | 692 | 让 QQ Bot 接入 DeepSeek Harness（dsh）的官方插件 |
-| [moa-plus](https://github.com/Burns1028/moa-plus) | 渠道 | 🟢 活跃 | TypeScript | 624 | DeepSeek Harness 的多智能体协作插件，支持智能体持续工作、共享知识、直接通信和独立审查。 Multi-agent collaboration for DeepSeek Harne… |
+| [moa-plus](https://github.com/Burns1028/moa-plus) | 渠道 | 🟢 活跃 | TypeScript | 628 | DeepSeek Harness 的多智能体协作插件，支持智能体持续工作、共享知识、直接通信和独立审查。 Multi-agent collaboration for DeepSeek Harne… |
 | [de-anthropocentric-research-engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) | 渠道 | 🟢 活跃 | — | 568 | Give an AI a research direction: it runs literature synthesis, gap validation, hypothesis formati… |
-| [Mebular](https://github.com/Windsander/Mebular) | 渠道 | 🟢 活跃 | JavaScript | 542 | 🌌 Mebular 忆云 · 智能体共享记忆与任务协作 \| One shared memory and task graph for all your AI agents and device… |
+| [Mebular](https://github.com/Windsander/Mebular) | 渠道 | 🟢 活跃 | JavaScript | 546 | 🌌 Mebular 忆云 · 智能体共享记忆与任务协作 \| One shared memory and task graph for all your AI agents and device… |
 | [dsh-commandcode-provider](https://github.com/Mars-Sea/dsh-commandcode-provider) | 渠道 | 🟢 活跃 | TypeScript | 520 | Command Code provider plugin for DeepSeek Harness (dsh). Adds Command Code model access, live mod… |
 | [dsh-wechat](https://github.com/xcisxc29/dsh-wechat) | 渠道 | 🟢 活跃 | TypeScript | 463 | WeChat channel for DeepSeek Harness |
-| [dsh-plugin-index](https://github.com/polang233/dsh-plugin-index) | 渠道 | 🟢 活跃 | JavaScript | 460 | Open Plugin Market — Community plugin index for DeepSeek Harness (DSH).  照顾小开发者的插件索引、插件市场、开放插件市场 |
+| [dsh-plugin-index](https://github.com/polang233/dsh-plugin-index) | 渠道 | 🟢 活跃 | JavaScript | 461 | Open Plugin Market — Community plugin index for DeepSeek Harness (DSH).  照顾小开发者的插件索引、插件市场、开放插件市场 |
 | [deepseek-harness-mobile](https://github.com/sorsama/deepseek-harness-mobile) | 渠道 | 🟢 活跃 | Kotlin | 436 | Android companion for DeepSeek Harness \| chat, goals, approvals & notifications from your phone,… |
 | [genie](https://github.com/automagik-si/genie) | 渠道 | 🟢 活跃 | TypeScript | 352 | Wishes in, PRs out. CLI agent that interviews you, plans the work, dispatches parallel agents in … |
 | [welink](https://github.com/runzhliu/welink) | 渠道 | 🟢 活跃 | TypeScript | 349 | 🔍微信聊天数据分析的本地化AI-agent(Docker/Windows/MacOS) · AI分身 / 大模型分析 / 好友排行 / 词云 / 情感趋势 / 群聊画像 |
@@ -104,11 +104,11 @@
 | [ax-feishu-bridge](https://github.com/AX1202/ax-feishu-bridge) | 渠道 | 🟠 放缓 | TypeScript | 60 | 飞书/Lark 机器人桥接，同时支持 Pi 和 DeepSeek Harness（DSH）双平台，随时随地远程与你的编程助手对话 |
 | [dsh-im-gateway](https://github.com/zhuiyueya/dsh-im-gateway) | 渠道 | 🟠 放缓 | TypeScript | 60 | 把 dsh agent 接入微信、飞书等 20+ 聊天平台的聚合网关插件 \| Aggregate IM gateway for DeepSeek Harness (dsh): connect … |
 | [dsh-vscode](https://github.com/Fengze233/dsh-vscode) | 渠道 | 🟢 活跃 | TypeScript | 59 | DeepSeek Harness (DSH) inside VS Code — embedded web UI, auto-start, auth relay, bridge integrati… |
+| [dsh-skydive-win](https://github.com/lzx6133-cloud-all/dsh-skydive-win) | 渠道 | 🟢 活跃 | JavaScript | 58 | SkyDive Panel — DSH 桌面浮窗插件：常驻小窗里的独立会话，系统级鼠标键盘 + 窗口定位 + 语音「允许」，Windows 专用 |
 | [dsh-remote-mobile](https://github.com/IceApriler/dsh-remote-mobile) | 渠道 | 🟢 活跃 | JavaScript | 57 | DeepSeek Harness 远程与移动端安全网关插件：零修改 DSH 底层代码安全开放局域网与 Tailscale 连接 \| DeepSeek Harness (DSH) Remote … |
 | [dsh-multitask](https://github.com/Senguk520/dsh-multitask) | 渠道 | 🟡 关注 | JavaScript | 57 | A Multitask "shock absorber" plugin & agent preset for DeepSeek Harness (DSH): the main chat only… |
 | [chat-in-dsh](https://github.com/YinkaiYu/chat-in-dsh) | 渠道 | 🟢 活跃 | JavaScript | 57 | 在 DeepSeek Harness 里使用 DeepSeek 网页版聊天 \| The authentic DeepSeek web chat inside DeepSeek Harness … |
 | [agent-team](https://github.com/limuyang2/agent-team) | 渠道 | 🟠 放缓 | TypeScript | 55 | Multi-agent team collaboration for DeepSeek Harness, with independent models, skills, MCP tools, … |
-| [dsh-skydive-win](https://github.com/lzx6133-cloud-all/dsh-skydive-win) | 渠道 | 🟢 活跃 | JavaScript | 54 | SkyDive Panel — DSH 桌面浮窗插件：常驻小窗里的独立会话，系统级鼠标键盘 + 窗口定位 + 语音「允许」，Windows 专用 |
 | [dsh-language-bridge](https://github.com/tonyzdev/dsh-language-bridge) | 渠道 | 🟡 关注 | JavaScript | 54 | DeepSeek Harness plugin: per-model working languages, with DeepSeek translating prompts and replies |
 | [hedgehog](https://github.com/skyf0xx/hedgehog) | 渠道 | 🟢 活跃 | JavaScript | 52 | HEDGEHOG codes Cleaner, Faster and with Fewer Tokens. Hedgehog's AI-driven development builds a t… |
 | [long-horizon-runtime](https://github.com/ynymhrb/long-horizon-runtime) | 渠道 | 🟡 关注 | TypeScript | 51 | Durable long-horizon task runtime for DeepSeek Harness — plan, confirm, track, and resume AI work… |
@@ -125,7 +125,6 @@
 | [dsh-meme-hub](https://github.com/the-beating-light-of-the-nail/dsh-meme-hub) | 渠道 | 🟡 关注 | — | 45 | 🐋 The meme side of DeepSeek Harness — 贪玩蓝鲸/QQ2006/whale girls/mini-games · A curated tour of the … |
 | [cute-fat-fish-pet](https://github.com/12we21/cute-fat-fish-pet) | 渠道 | 🟡 关注 | JavaScript | 44 | 蓝毛小女仆 (Blue-Haired Little Maid) · 住在 Windows 桌面上的 Q 版蓝发小女仆桌面宠物：106 个手绘透明动画、本地 Ollama 或在线模型陪聊、可选看屏… |
 | [dsh-interconnect](https://github.com/Chinesezjc/dsh-interconnect) | 渠道 | 🟢 活跃 | TypeScript | 44 | 跨实例消息/事件交接插件 |
-| [dsh-lsp-actions](https://github.com/PerryLink/dsh-lsp-actions) | 渠道 | 🟢 活跃 | TypeScript | 44 | LSP action surface for DeepSeek Harness: diagnostics, formatting, completion, code actions, symbo… |
 | [dsh-feishu](https://github.com/PGZXB/dsh-feishu) | 渠道 | 🟡 关注 | TypeScript | 38 | DeepSeek Harness 的飞书 UI：面板驱动控制台，卡内审批与提问，流式卡片，扫码一键配置 |
 | [dsh-web-ui-notify](https://github.com/bill9109/dsh-web-ui-notify) | 渠道 | 🟠 放缓 | TypeScript | 33 | 为 DSH 增加桌面通知提醒 |
 | [dsh-talk](https://github.com/PerryLink/dsh-talk) | 渠道 | 🟢 活跃 | TypeScript | 22 | 语音输入输出：麦克风语音转文字与文字转语音 |
@@ -143,6 +142,7 @@
 | [dsh-knowledge-library](https://github.com/Alan-dong-dong/dsh-knowledge-library) | 渠道 | 🟠 放缓 | TypeScript | 4 | 拾页：DeepSeek Harness 本地资料库插件，采集网页、文本与字幕，分类检索并供 Agent 引用分析。 |
 | [dsh-memory-lite](https://github.com/alanzhao0128/dsh-memory-lite) | 渠道 | 🟢 活跃 | TypeScript | 4 | Lightweight zero-dependency long-term memory for DeepSeek Harness: Markdown memory store, L0 cata… |
 | [dsh-visual-intelligence-engine](https://github.com/alccs/dsh-visual-intelligence-engine) | 渠道 | 🟢 活跃 | JavaScript | 4 | DeepSeek Harness visual plugin: interactive graphics with native prose, structured input, local r… |
+| [dsh-language-1c-bsl](https://github.com/aleksandr-ermakov/dsh-language-1c-bsl) | 渠道 | 🟢 活跃 | JavaScript | 4 | Подсветка синтаксиса 1С (BSL/SDBL) в DeepSeek Harness: просмотр .bsl/.sbsl/.os/.sdbl в панели док… |
 | [foreman-dsh](https://github.com/AllDurham/foreman-dsh) | 渠道 | 🟠 放缓 | JavaScript | 4 | 贵脑+贱手: cloud-orchestrator + local-worker lanes (delegate & read-only scout) for DeepSeek Harness … |
 | [dsh-angelina-pet](https://github.com/alybg/dsh-angelina-pet) | 渠道 | 🟠 放缓 | JavaScript | 4 | DeepSeek Harness 部署级桌宠：右下角随 Agent 工作状态切换 GIF 动画，气泡实时显示 DeepSeek 余额与语音台词，可拖动、可点击互动，任务完成随机播放语音。 |
 | [deepseek-harness-peak-reminder](https://github.com/Amir-Keshtkar/deepseek-harness-peak-reminder) | 渠道 | 🟡 关注 | JavaScript | 4 | DeepSeek Harness plugin: live peak/off-peak price clock, token usage and cost, account balance, n… |
@@ -162,13 +162,13 @@
 | [dsh-win-toolkit](https://github.com/Edge-Echo/dsh-win-toolkit) | 渠道 | 🟠 放缓 | JavaScript | 4 | Windows-native capability pack for DeepSeek Harness (dsh): clipboard, notifications, hosts file, … |
 | [dsh-vault](https://github.com/feiyang-dev/dsh-vault) | 渠道 | 🟡 关注 | JavaScript | 4 | DeepSeek Harness 数据保险箱插件（dsh-vault）—— 自动备份、清空检测、一键恢复，保护聊天记录与工作区数据；可经桌面端一键安装或命令行 dsh plugin add 安装。 |
 | [dsh-whale-widget-sankou](https://github.com/fiven577/dsh-whale-widget-sankou) | 渠道 | 🟠 放缓 | JavaScript | 4 | DSH 小鲸鱼余额挂件·三口皮肤版 —— 基于 MeteorNOX/DeepSeek-Balance-Whale-Widget（MIT）的修改版：自定义桌宠“三口”形象/语音/不同状态动画，含余… |
-| [dsh-lit-search](https://github.com/Flan246/dsh-lit-search) | 渠道 | 🟠 放缓 | TypeScript | 4 | Academic literature search, citation and BibTeX tools for DeepSeek Harness and any agent (Crossre… |
 | [dsh-plugin-fft-bundle](https://github.com/FtShare-Lab/dsh-plugin-fft-bundle) | 渠道 | 🟢 活跃 | JavaScript | 4 | DeepSeek Harness 金融工作台：FTShare 数据源、K 线、出图与 A 股/商品期货模拟盘（FTShare data, K-line, stock & futures pape… |
 | [dsh-wechat-mp-studio](https://github.com/FuncWei/dsh-wechat-mp-studio) | 渠道 | 🟠 放缓 | Python | 4 | 微信公众号内容生产工作台：防低创作度结构轮换写作法 + 视觉基线 + gpt-image 配图管线 + OCR 验收 + 小绿书草稿接口实测 (DeepSeek Harness plugin) |
 | [dsh-commandcode-quota](https://github.com/fuqiancheng/dsh-commandcode-quota) | 渠道 | 🟡 关注 | JavaScript | 4 | Command Code balance and quota panel for DeepSeek Harness: balance and the 5-hour, weekly and mon… |
 | [dsh-qwen-token-plan-full](https://github.com/Fushena/dsh-qwen-token-plan-full) | 渠道 | 🟢 活跃 | JavaScript | 4 | Alibaba Cloud Bailian Qwen Token Plan full-routing provider for DeepSeek Harness (DSH 0.2.x / 0.3… |
 | [dsh-chatvoice](https://github.com/FuzzySoul/dsh-chatvoice) | 渠道 | 🟠 放缓 | JavaScript | 4 | ChatVoice — free voice input + AI reply read-aloud for DeepSeek Harness (dsh). 零配置/零成本/免 API key … |
 | [gravity-radar](https://github.com/FYOLU/gravity-radar) | 渠道 | 🟢 活跃 | TypeScript | 4 | Gravity · Context & Plugin Radar — a local planetary orrery for DSH plugin token footprint, tool … |
+| [DSH-Mobile-Agent-Remote](https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote) | 渠道 | 🟢 活跃 | JavaScript | 4 | DSH Mobile-Agent Remote: phone console for DeepSeek Harness — send tasks, watch progress, get not… |
 | [dsh-chords](https://github.com/GinerYard/dsh-chords) | 渠道 | 🟠 放缓 | JavaScript | 4 | A chord between code and natural language — CHORDS = Code Harness, Online Reference for DeepSeek. |
 | [dsh-tela](https://github.com/gjunyoung/dsh-tela) | 渠道 | 🟢 活跃 | JavaScript | 4 | Unofficial Windows DSH plugin for the local tela (MiniMax-H3 / H3-Image) engine: install and conf… |
 | [dsh-stylevault](https://github.com/GptsApp/dsh-stylevault) | 渠道 | 🟠 放缓 | JavaScript | 4 | StyleVault — classic themes + Style Settings for DeepSeek Harness (30 palettes, shareable configs) |
@@ -241,7 +241,6 @@
 | [dsh-engram-relay](https://github.com/yjh051108/dsh-engram-relay) | 渠道 | 🟠 放缓 | Python | 4 | dsh-engram-relay 公开镜像（上游：dsh-external/dsh-engram-relay）：跨会话分层记忆 + 哈希×语义×因果超稀疏唤醒，13 个 engram_* 工具，… |
 | [DSH-telegram](https://github.com/yuko0331/DSH-telegram) | 渠道 | 🟠 放缓 | JavaScript | 4 | 通过 Telegram 私聊远程使用和查看 DeepSeek Harness |
 | [dsh-our-free-model-balance-zxp](https://github.com/zengxiangpeng123/dsh-our-free-model-balance-zxp) | 渠道 | 🟡 关注 | JavaScript | 4 | 在 DSH 输入框旁显示 Our Free Model（OFM）各渠道剩余额度；需先安装 dsh-our-free-model 并登录渠道。 |
-| [qixi-plugin](https://github.com/Zhang9628/qixi-plugin) | 渠道 | 🟠 放缓 | TypeScript | 4 | Qixi Festival Easter Egg Plugin: festive skins, bullet comments, and shareable cards.  七夕节彩蛋插件，节日… |
 | [dsh-quadrant-todo](https://github.com/ZIYE-JK/dsh-quadrant-todo) | 渠道 | 🟢 活跃 | JavaScript | 4 | Four-quadrant todo manager for the DSH sidebar: month and week calendar views, per-period complet… |
 | [dsh-plugin-skydive-launcher](https://github.com/ziyu-agile/dsh-plugin-skydive-launcher) | 渠道 | 🟢 活跃 | TypeScript | 4 | Skydive-style Computer Use launcher & macOS native frosted-glass Dynamic Island for DeepSeek Harn… |
 | [dsh-weixin-clawbot](https://github.com/zp-home/dsh-weixin-clawbot) | 渠道 | 🟠 放缓 | JavaScript | 4 | Phone-to-DSH control through Tencent's official Weixin ClawBot/iLink channel \| 基于腾讯官方微信 ClawBot/… |
@@ -257,11 +256,11 @@
 
 | 插件 | 类型 | 活跃 | 语言 | ⭐ | 说明 |
 |---|---|---|---|---|---|
-| [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | 插件 | 🟢 活跃 | JavaScript | 36829 | Prompt as Code \| GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词… |
-| [PicGo](https://github.com/Molunerfinn/PicGo) | 插件 | 🟢 活跃 | TypeScript | 27590 | :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code e… |
+| [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | 插件 | 🟢 活跃 | JavaScript | 36830 | Prompt as Code \| GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词… |
+| [PicGo](https://github.com/Molunerfinn/PicGo) | 插件 | 🟢 活跃 | TypeScript | 27592 | :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code e… |
 | [modlens](https://github.com/liustack/modlens) | 插件 | 🟢 活跃 | TypeScript | 5221 | DSH 首个视觉插件：纯文本模型的视觉桥梁 |
-| [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | 插件 | 🟢 活跃 | TypeScript | 2192 | 可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generate… |
-| [dsh-synapse](https://github.com/liangmianya/dsh-synapse) | 插件 | 🟢 活跃 | JavaScript | 1376 | A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session … |
+| [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | 插件 | 🟢 活跃 | TypeScript | 2193 | 可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generate… |
+| [dsh-synapse](https://github.com/liangmianya/dsh-synapse) | 插件 | 🟢 活跃 | JavaScript | 1377 | A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session … |
 | [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 插件 | 🟢 活跃 | JavaScript | 1331 | Eyes for text-only DeepSeek Harness agents: built-in free vision chain (no key) + pixel-level vis… |
 | [agent-vision-toolkit](https://github.com/Anionex/agent-vision-toolkit) | 插件 | 🟢 活跃 | Python | 1272 | 为纯文本模型设计的视觉工具箱：多图理解、长截图 OCR、前端 UI 还原、GUI 自动化，可接入 Codex/Claude Code/Pi/Oh My Pi/OpenCode |
 | [dsh-drawai](https://github.com/fourzkw/dsh-drawai) | 插件 | 🟢 活跃 | JavaScript | 1203 | 🎨 DeepSeek Harness 的 AI 原生视觉创作工作台。与 AI 在同一份可编辑工程中绘图、制作 MG 动画、剪辑视频，支持 SVG、PNG、MP4 和剪映草稿导出。 |
@@ -270,16 +269,16 @@
 | [dsh-mobile](https://github.com/Clarklevis1995/dsh-mobile) | 插件 | 🟢 活跃 | Kotlin | 903 | DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness … |
 | [Awesome-AI-Pedia](https://github.com/Awesome-AI-Pedia/Awesome-AI-Pedia) | 插件 | 🟢 活跃 | Python | 817 | 🔥🔥🔥AI skills大全 mcp ai知识库 Agent 全维度 AI 资源百科，DSH插件 收录大模型、智能 Agent、RAG 检索增强、多模态、MLOps、AI 应用工具、AI面试集、… |
 | [deepseek-harness-studio](https://github.com/fufankeji/deepseek-harness-studio) | 插件 | 🟠 放缓 | TypeScript | 743 | DeepSeek Harness 零代码桌面端｜一键启动，支持 Windows 与 macOS；内置插件发现、热点插件推送、一键安装与管理、AI 智能推荐和视觉增强。 |
-| [dsh-video-storyboard](https://github.com/SAOS-3624/dsh-video-storyboard) | 插件 | 🟢 活跃 | JavaScript | 667 | Scene-aware storyboard for DeepSeek Harness: 9-16 numbered cells with timestamps + transcript + a… |
+| [dsh-video-storyboard](https://github.com/SAOS-3624/dsh-video-storyboard) | 插件 | 🟢 活跃 | JavaScript | 668 | Scene-aware storyboard for DeepSeek Harness: 9-16 numbered cells with timestamps + transcript + a… |
 | [dsh-codex-subscription](https://github.com/WSL043/dsh-codex-subscription) | 插件 | 🟢 活跃 | JavaScript | 641 | Use your ChatGPT Plus / Pro (Codex) subscription in DeepSeek Harness (DSH): GPT-6 & Codex models,… |
 | [dsh-meme](https://github.com/yyh-001/dsh-meme) | 插件 | 🟢 活跃 | JavaScript | 625 | DeepSeek Harness 表情包插件：输入框一键发图、文字 token 斗图、情绪主动发图、AI 自动学图，图库市场一键安装。 · Meme/sticker plugin for Dee… |
 | [PPT-Design-Skill](https://github.com/sunchaokun/PPT-Design-Skill) | 技能 | 🟠 放缓 | Python | 555 | Precision PPT design skill for OpenCode/Claude Code/Codex, with 40,000+ styles, pixel-perfect Bui… |
 | [dsh-ios](https://github.com/ZSeven-W/dsh-ios) | 插件 | 🟢 活跃 | TypeScript | 498 | DeepSeek Harness (DSH) plugin: a live iOS Simulator — and a USB-connected iPhone — inside the con… |
-| [BloomTutor](https://github.com/Li-Evan/BloomTutor) | 插件 | 🟡 关注 | Python | 387 | Open-source AI tutor for personalized learning: Socratic, adaptive lessons to learn anything. Cla… |
+| [BloomTutor](https://github.com/Li-Evan/BloomTutor) | 插件 | 🟡 关注 | Python | 388 | Open-source AI tutor for personalized learning: Socratic, adaptive lessons to learn anything. Cla… |
 | [dsh-design-studio](https://github.com/OrderG-X/dsh-design-studio) | 插件 | 🟢 活跃 | JavaScript | 371 | DeepSeek Harness AI 设计工作台｜一句话出三版，点选编辑，逐像素比对转代码。155 套模板、168 个组件、1,506 个图标、9 种代码目标。AI design studio… |
 | [Envoy](https://github.com/regrevia/Envoy) | 插件 | 🟢 活跃 | Python | 277 | 蒸馏一切链接。视频、图文、本地文件，丢给你的 AI 就行。Envoy 按时间戳对齐关键帧与转写，让视觉模型对着画面听懂讲解，不必逐帧消耗 token。 / Distill every link.… |
 | [dsh-crew](https://github.com/ZSeven-W/dsh-crew) | 插件 | 🟡 关注 | JavaScript | 230 | DeepSeek Harness (DSH) plugin: dispatch work to DSH agents from Claude Code / Codex — native suba… |
-| [new-litigation-visualization](https://github.com/MiaoQichuan/new-litigation-visualization) | 插件 | 🟢 活跃 | Python | 206 | 把法律画出来 · Make the Law Visible —— 给法律人的诉讼可视化工具集，八个模块：重画、时间轴、关系图、大事记、对抗图、图表、课件、案件看板。照录原文、每项可追溯、脚本算图… |
+| [new-litigation-visualization](https://github.com/MiaoQichuan/new-litigation-visualization) | 插件 | 🟢 活跃 | Python | 208 | 把法律画出来 · Make the Law Visible —— 给法律人的诉讼可视化工具集，八个模块：重画、时间轴、关系图、大事记、对抗图、图表、课件、案件看板。照录原文、每项可追溯、脚本算图… |
 | [dsh-codex-connect](https://github.com/franksong2702/dsh-codex-connect) | 插件 | 🟢 活跃 | TypeScript | 202 | Use openai-codex models and image generation via ChatGPT OAuth for DeepSeek Harness. |
 | [dsh-jev-plugin](https://github.com/luobosibing2/dsh-jev-plugin) | 插件 | 🟡 关注 | JavaScript | 196 | Native DeepSeek Harness (DSH) plugin integrating TypeSafe Jev or Decision api like luna as a Syst… |
 | [omnimux-client](https://github.com/omnimux-ai/omnimux-client) | 插件 | 🟢 活跃 | JavaScript | 185 | Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent work… |
@@ -293,10 +292,10 @@
 | [dsh-qwen-paint](https://github.com/wonderandyou/dsh-qwen-paint) | 插件 | 🟠 放缓 | JavaScript | 114 | DSH 插件：在对话里调用本机 ComfyUI，用千问 Qwen-Image 2.1 出图。纯本地、不出网、不需要 API Key。 |
 | [treasure-map](https://github.com/JoeyZzZzZz/treasure-map) | 插件 | 🟡 关注 | Python | 110 | A firmware map for your AI agent, served over MCP. Finds dangerous call sites across a whole firm… |
 | [dsh-talk-map](https://github.com/Tasihi89/dsh-talk-map) | 插件 | 🟠 放缓 | JavaScript | 108 | Visual conversation map for DeepSeek Harness — sessions as cards on a whiteboard: drag to arrange… |
-| [agent-memory](https://github.com/yb-zhai/agent-memory) | 插件 | 🟢 活跃 | JavaScript | 103 | Zero-dependency, local-first Agent memory system: 4-arm recall + nebula visualization panel + MCP |
+| [agent-memory](https://github.com/yb-zhai/agent-memory) | 插件 | 🟢 活跃 | JavaScript | 104 | Zero-dependency, local-first Agent memory system: 4-arm recall + nebula visualization panel + MCP |
 | [dsh-raw-html-v2](https://github.com/plolpl789/dsh-raw-html-v2) | 插件 | 🟠 放缓 | JavaScript | 102 | VCP visual-synesthesia plugin v2 for DeepSeek Harness (official Slot API): raw-HTML vcp-root card… |
 | [dsh-raw-html](https://github.com/plolpl789/dsh-raw-html) | 插件 | 🟠 放缓 | JavaScript | 96 | VCP visual-synesthesia protocol plugin for DeepSeek Harness: render agent HTML output as real UI … |
-| [Tokdash](https://github.com/JingbiaoMei/Tokdash) | 插件 | 🟢 活跃 | Python | 95 | Agent Dashboard: Visualization and analytics for Sessions and Quota Usage. Track, analyze, and op… |
+| [Tokdash](https://github.com/JingbiaoMei/Tokdash) | 插件 | 🟢 活跃 | Python | 94 | Agent Dashboard: Visualization and analytics for Sessions and Quota Usage. Track, analyze, and op… |
 | [deep-blend](https://github.com/pearjelly/deep-blend) | 插件 | 🟢 活跃 | JavaScript | 93 | Create and refine Blender product scenes in DSH: editable recipes, model imports, real previews, … |
 | [dsh-AuthInOne](https://github.com/Stormycry-cryp/dsh-AuthInOne) | 插件 | 🟠 放缓 | JavaScript | 93 | Self-contained DeepSeek Harness (DSH) plugin for Provider/Auth login, model switching, image fall… |
 | [dsh-workbuddy-trae-qoder-connect](https://github.com/chengshenyangtai/dsh-workbuddy-trae-qoder-connect) | 插件 | 🟠 放缓 | JavaScript | 92 | 把 WorkBuddy（多账号/企业版）、Trae CN / TRAE SOLO CN、Qoder CN 三家订阅聚合进同一个 DSH 模型选择器：会话内换模型不丢历史、积分倍率、逐模型思考档位… |
@@ -393,18 +392,18 @@
 
 | 插件 | 类型 | 活跃 | 语言 | ⭐ | 说明 |
 |---|---|---|---|---|---|
-| [dsh-market](https://github.com/dsh-market/dsh-market) | 插件 | 🟢 活跃 | TypeScript | 15289 | The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场 |
+| [dsh-market](https://github.com/dsh-market/dsh-market) | 插件 | 🟢 活跃 | TypeScript | 15293 | The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场 |
 | [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 技能 | 🟢 活跃 | TypeScript | 11188 | Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension fo… |
-| [yao](https://github.com/YaoApp/yao) | 插件 | 🟡 关注 | Go | 8405 | ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, a… |
+| [yao](https://github.com/YaoApp/yao) | 插件 | 🟡 关注 | Go | 8406 | ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, a… |
 | [Agentero](https://github.com/poco-ai/Agentero) | 插件 | 🟢 活跃 | TypeScript | 3336 | Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agen… |
 | [J-Space-Cognition-Suite](https://github.com/Tiger3807861189/J-Space-Cognition-Suite) | 插件 | 🟠 放缓 | Python | 2967 | J-Space Cognition Suite — a model-agnostic inference-time control suite for deep reasoning, long-… |
-| [dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | 插件 | 🟢 活跃 | JavaScript | 2385 | 为DeepSeek Harness提供的免费网络搜索服务商：即使没有API密钥也可使用。Free web search provider for DeepSeek Harness:usable … |
-| [deja-vu](https://github.com/vshulcz/deja-vu) | 插件 | 🟢 活跃 | Go | 1970 | Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes … |
+| [dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | 插件 | 🟢 活跃 | JavaScript | 2387 | 为DeepSeek Harness提供的免费网络搜索服务商：即使没有API密钥也可使用。Free web search provider for DeepSeek Harness:usable … |
+| [deja-vu](https://github.com/vshulcz/deja-vu) | 插件 | 🟢 活跃 | Go | 1971 | Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes … |
 | [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 插件 | 🟢 活跃 | TypeScript | 1261 | Chrome 侧边栏扩展：让 DSH 直接操控你的浏览器 |
 | [Browser4](https://github.com/platonai/Browser4) | 插件 | 🟢 活跃 | Kotlin | 1206 | Browser4 — One Agent. All Browsers. Intelligent Extraction at Scale. Harness, CLI, swarm, corouti… |
-| [modsearch](https://github.com/liustack/modsearch) | 插件 | 🟡 关注 | TypeScript | 1117 | DSH Web 搜索插件：纯文本模型的搜索桥梁 |
-| [movo](https://github.com/himovo/movo) | 插件 | 🟢 活跃 | Python | 884 | Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research,… |
-| [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 插件 | 🟢 活跃 | TypeScript | 783 | Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume … |
+| [modsearch](https://github.com/liustack/modsearch) | 插件 | 🟡 关注 | TypeScript | 1118 | DSH Web 搜索插件：纯文本模型的搜索桥梁 |
+| [movo](https://github.com/himovo/movo) | 插件 | 🟢 活跃 | Python | 885 | Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research,… |
+| [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 插件 | 🟢 活跃 | TypeScript | 794 | Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume … |
 | [marketingdashboard](https://github.com/theBigGavin/marketingdashboard) | 插件 | 🟢 活跃 | TypeScript | 758 | 面向金融与产业研究的一屏式实时行情大屏：A股/港股/美股指数、大宗商品、美债收益率、板块热点、主力资金流、7×24 快讯、产业链自选股、AI 大模型 Token 追踪。A real-time m… |
 | [anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh) | 插件 | 🟢 活跃 | TypeScript | 696 | AnySearch web search provider and advanced search tools for DeepSeek Harness (DSH) |
 | [Agentkey](https://github.com/chainbase-labs/Agentkey) | 插件 | 🟢 活跃 | Shell | 694 | Connect your AI agent to the world — Web search, Social media, Crypto & On-chain data. One plugin… |
@@ -529,21 +528,21 @@
 
 | 插件 | 类型 | 活跃 | 语言 | ⭐ | 说明 |
 |---|---|---|---|---|---|
-| [Mole](https://github.com/tw93/Mole) | 插件 | 🟢 活跃 | Shell | 78806 | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI,… |
-| [AiToEarn](https://github.com/yikart/AiToEarn) | 插件 | 🟢 活跃 | TypeScript | 30894 | Let's use AI to Earn! |
-| [dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 插件 | 🟢 活跃 | JavaScript | 21084 | dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-p… |
-| [treg](https://github.com/superdesigndev/treg) | 插件 | 🟢 活跃 | Python | 11233 | OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn |
-| [DS-Bot](https://github.com/Fei-Craft/DS-Bot) | 插件 | 🟢 活跃 | JavaScript | 10908 | A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats. |
-| [webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer) | 插件 | 🟢 活跃 | Python | 8255 | 基于 Claude Code 的长篇网文辅助创作系统，解决 AI 写作中的「遗忘」和「幻觉」问题，支持 200 万字量级 连载创作。 |
-| [dsh-purge](https://github.com/mmparko/dsh-purge) | 插件 | 🟠 放缓 | JavaScript | 7402 | DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作… |
-| [dsh-ops](https://github.com/T-Auto/dsh-ops) | 插件 | 🟢 活跃 | JavaScript | 6530 | A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time… |
+| [Mole](https://github.com/tw93/Mole) | 插件 | 🟢 活跃 | Shell | 78816 | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI,… |
+| [AiToEarn](https://github.com/yikart/AiToEarn) | 插件 | 🟢 活跃 | TypeScript | 30904 | Let's use AI to Earn! |
+| [dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 插件 | 🟢 活跃 | JavaScript | 21098 | dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-p… |
+| [treg](https://github.com/superdesigndev/treg) | 插件 | 🟢 活跃 | Python | 11244 | OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn |
+| [DS-Bot](https://github.com/Fei-Craft/DS-Bot) | 插件 | 🟢 活跃 | JavaScript | 10909 | A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats. |
+| [webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer) | 插件 | 🟢 活跃 | Python | 8256 | 基于 Claude Code 的长篇网文辅助创作系统，解决 AI 写作中的「遗忘」和「幻觉」问题，支持 200 万字量级 连载创作。 |
+| [dsh-purge](https://github.com/mmparko/dsh-purge) | 插件 | 🟠 放缓 | JavaScript | 7406 | DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作… |
+| [dsh-ops](https://github.com/T-Auto/dsh-ops) | 插件 | 🟢 活跃 | JavaScript | 6533 | A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time… |
 | [dsh-context](https://github.com/bowenliang123/dsh-context) | 插件 | 🟢 活跃 | TypeScript | 5717 | 上下文洞察面板：查看模型上下文窗口的组成与变化——构成对照窗口大小、按请求历史趋势、压缩/注入事件、消息级 token 统计 |
 | [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 插件 | 🟢 活跃 | TypeScript | 5553 | 侧边栏完整工作台：支持三方扩展注册新 Tab，内置文件渲染/编辑、终端、Git、子代理 |
-| [dsh-anchored-standard](https://github.com/xiaobright/dsh-anchored-standard) | 插件 | 🟠 放缓 | JavaScript | 3683 | Two-phase DeepSeek Harness preset: Minimal-aligned bootstrap, then full Standard tools (Project2 … |
+| [dsh-anchored-standard](https://github.com/xiaobright/dsh-anchored-standard) | 插件 | 🟠 放缓 | JavaScript | 3684 | Two-phase DeepSeek Harness preset: Minimal-aligned bootstrap, then full Standard tools (Project2 … |
 | [ecs](https://github.com/oneclickvirt/ecs) | 插件 | 🟢 活跃 | Go | 2606 | VPS Fusion Monster — Server Benchmark (Go Edition) Aims to be the most comprehensive and fastest … |
 | [EAC-design-world](https://github.com/Ebony-Vinyl/EAC-design-world) | 插件 | 🟡 关注 | JavaScript | 2203 | DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出 |
-| [dsh-media-desk](https://github.com/woniuniuniu/dsh-media-desk) | 插件 | 🟢 活跃 | JavaScript | 1988 | DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜 |
-| [dsh-unrestricted](https://github.com/yexi-by/dsh-unrestricted) | 插件 | 🟢 活跃 | JavaScript | 1754 | DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用 |
+| [dsh-media-desk](https://github.com/woniuniuniu/dsh-media-desk) | 插件 | 🟢 活跃 | JavaScript | 1989 | DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜 |
+| [dsh-unrestricted](https://github.com/yexi-by/dsh-unrestricted) | 插件 | 🟢 活跃 | JavaScript | 1755 | DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用 |
 | [Study-Mate](https://github.com/Miaotofu01/Study-Mate) | 插件 | 🟢 活跃 | JavaScript | 1704 | 你的AI学习搭档：定路线、讲知识、做项目，边学边做，学透一门科目 |
 | [dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll) | 插件 | 🟡 关注 | JavaScript | 1533 | DSH 插件：每天替你刷一轮 B站，读字幕挑出值得的、写一份日报，值得的 @ 你 |
 | [dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win) | 插件 | 🟢 活跃 | JavaScript | 1267 | DeepSeek Harness的Windows电脑操控插件 / Windows computer use for DeepSeek Harness |
@@ -555,18 +554,18 @@
 | [fujiang-dsh](https://github.com/c3cvld7aag/fujiang-dsh) | 插件 | 🟠 放缓 | JavaScript | 1019 | 富江DSH完美破甲｜富江破甲 DSH 本地插件，内置提示词规则，支持 Windows 一键安装、环境自动准备与一键卸载，全中文使用说明。 |
 | [agy-staff](https://github.com/keli-wen/agy-staff) | 插件 | 🟢 活跃 | JavaScript | 983 | Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex, and D… |
 | [dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model) | 插件 | 🟡 关注 | Python | 961 | 基于dsh web实现的多种模式，目的是服务于redteam进行授权的安全研究，覆盖渗透测试、红队评估、代码审计等范围领域，请勿用于非法行为。（允许二开，赋予模块各位自己的业务逻辑，方法论只有自… |
+| [dsh-uumit-remote](https://github.com/uumit-ai/dsh-uumit-remote) | 插件 | 🟢 活跃 | JavaScript | 957 | — |
 | [dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen) | 插件 | 🟡 关注 | JavaScript | 924 | DeepSeek Harness 的启动界面与启动动画插件 |
 | [MindMemOS](https://github.com/mindscale-noah/MindMemOS) | 插件 | 🟢 活跃 | Python | 906 | — |
-| [dsh-uumit-remote](https://github.com/uumit-ai/dsh-uumit-remote) | 插件 | 🟢 活跃 | JavaScript | 902 | — |
-| [dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | 插件 | 🟢 活跃 | JavaScript | 886 | 让 AI 实时看见你的屏幕：按变化量筛选帧、多帧拼进一张图，静止画面几乎不花 token |
+| [dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | 插件 | 🟢 活跃 | JavaScript | 887 | 让 AI 实时看见你的屏幕：按变化量筛选帧、多帧拼进一张图，静止画面几乎不花 token |
 | [mnemon](https://github.com/mnemon-dev/mnemon) | 插件 | 🟢 活跃 | Go | 802 | LLM-supervised persistent memory for AI agents — graph-based recall, cross-session knowledge, sin… |
 | [dsh-adult-tension](https://github.com/daha1216/dsh-adult-tension) | 插件 | 🟢 活跃 | Python | 769 | DeepSeek 自带破甲 18+ 互动叙事：活人感 NPC（自主决策/拒绝迎合）、211个世界与上万素材、开局随心定制、世界自行运转、零漂移存档。 |
 | [dsh-xdpool](https://github.com/XDTrees/dsh-xdpool) | 插件 | 🟢 活跃 | TypeScript | 761 | 把你能白嫖的模型额度接进 DSH 同一个池：WorkBuddy 多账号自动容错、十四家扫码登录、76 家免费额度聚合、用量看板、模型路由、本地 OpenAI 网关、积分自动化。觉得有用的话可以打… |
 | [dsh-plugin-hub](https://github.com/dshplugin/dsh-plugin-hub) | 插件 | 🟢 活跃 | TypeScript | 617 | DSH Plugin 插件市场 - DeepSeek Harness Plugin Market (DSH) 下载与安装 · 插件大全 |
 | [dsh-plugin-shop](https://github.com/LivXue/dsh-plugin-shop) | 插件 | 🟢 活跃 | TypeScript | 614 | The most comprehensive DeepSeek Harness plugin market — refreshed daily, sourced across the Inter… |
-| [dsh-craft-anything](https://github.com/Fanqi89/dsh-craft-anything) | 插件 | 🟡 关注 | JavaScript | 599 | Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, wi… |
+| [dsh-craft-anything](https://github.com/Fanqi89/dsh-craft-anything) | 插件 | 🟡 关注 | JavaScript | 602 | Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, wi… |
 | [dsh-at-file](https://github.com/FSMargoo/dsh-at-file) | 插件 | 🟠 放缓 | JavaScript | 583 | Codex 风格 @文件 引用：工作区文件搜索与引用 |
-| [dsh-live-compact](https://github.com/Tranquillitatis-Lab/dsh-live-compact) | 插件 | 🟢 活跃 | JavaScript | 485 | 边做边压 Live Compact. Compress the finished turn in place and keep the prefix cache. |
+| [dsh-live-compact](https://github.com/Tranquillitatis-Lab/dsh-live-compact) | 插件 | 🟢 活跃 | JavaScript | 487 | 边做边压 Live Compact. Compress the finished turn in place and keep the prefix cache. |
 | [dsh-opencode-go](https://github.com/Duskriver/dsh-opencode-go) | 插件 | 🟢 活跃 | TypeScript | 483 | opencode-go订阅用户最佳DSH插件 |
 | [dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) | 插件 | 🟢 活跃 | JavaScript | 410 | 降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for… |
 | [dsh-pojia](https://github.com/superj0107/dsh-pojia) | 插件 | 🟢 活跃 | JavaScript | 393 | dsh-pojia v1.4.0 — DSH 破甲融合包：宿主清洗 + 破甲内核 + 流式拒答拦截 + CoT 档位控制 + 500 题评测台 · 支持 DSH 0.3.0-rc.4 · 交付率… |
@@ -595,14 +594,14 @@
 | [dsh-web-studyhub](https://github.com/EricWang1358/dsh-web-studyhub) | 插件 | 🟢 活跃 | JavaScript | 219 | StudyHub: a DeepSeek Harness (DSH) plugin that turns your own material into questions and spaced … |
 | [dsh-chief](https://github.com/gluztm/dsh-chief) | 插件 | 🟢 活跃 | JavaScript | 219 | AI 协作范式革命：你的AI助手，从管理对话到管理任务。对话可以换，任务接着做。任务线串起目标、任务板与工程档案，支持只读复核和项目记忆隔离。DeepSeek Harness task line… |
 | [dsh-mcp-apps-host](https://github.com/oriliz/dsh-mcp-apps-host) | 插件 | 🟡 关注 | TypeScript | 219 | MCP Apps Host plugin for DeepSeek Harness: renders interactive HTML cards from MCP _meta.ui in sa… |
+| [dsh-claude-preset](https://github.com/killher1/dsh-claude-preset) | 插件 | 🟢 活跃 | JavaScript | 213 | — |
 | [dsh-comfyui](https://github.com/fandc520/dsh-comfyui) | 插件 | 🟡 关注 | TypeScript | 212 | 一个基于DeepSeek-Harness的ComfyUI插件 |
-| [dsh-claude-preset](https://github.com/killher1/dsh-claude-preset) | 插件 | 🟢 活跃 | JavaScript | 212 | — |
 | [dsh-web-mobile](https://github.com/mexiaosqwq/dsh-web-mobile) | 插件 | 🟢 活跃 | TypeScript | 208 | DSH Web UI 移动端适配：窄屏好用，宽屏适用 |
 | [dsh-hongguo](https://github.com/frostming/dsh-hongguo) | 插件 | 🟢 活跃 | JavaScript | 205 | DSH plugin: watch Hongguo short dramas in the right sidebar while the agent works (built on openh… |
 | [brewreel](https://github.com/Finderchangchang/brewreel) | 插件 | 🟠 放缓 | JavaScript | 202 | 精酿 BrewReel：让 DeepSeek 这类便宜模型也能做出好看的竖版宣传片。写一份产品简报，AI 挑镜头、写文案，一条命令出片。3 种配方、6 个行业、广告法校验，开源可商用。 |
 | [dsh-qq-link](https://github.com/Yuuyuko-uu/dsh-qq-link) | 插件 | 🟢 活跃 | JavaScript | 198 | 通到 QQ：DSH 里的 AI 伙伴和 QQ 双向互通 —— 它说完话自动发到 QQ，你在 QQ 说的话自动转进 DSH（走 OneBot 11 HTTP，NapCat / SnowLuma 都行） |
 | [dsh-super-kanban](https://github.com/topmindspace/dsh-super-kanban) | 插件 | 🟢 活跃 | JavaScript | 194 | AI task kanban plugin for DeepSeek Harness — derives task goals, progress and issues from DSH ses… |
-| [deepseek-harness-android](https://github.com/dphmoblie/deepseek-harness-android) | 插件 | 🟢 活跃 | Kotlin | 192 | dsh安卓版：集成 DeepSeek Harness、Ubuntu 运行环境、插件与文件管理，以及用户授权的 Shizuku 和无障碍自动化。 |
+| [deepseek-harness-android](https://github.com/dphmoblie/deepseek-harness-android) | 插件 | 🟢 活跃 | Kotlin | 193 | dsh安卓版：集成 DeepSeek Harness、Ubuntu 运行环境、插件与文件管理，以及用户授权的 Shizuku 和无障碍自动化。 |
 | [dsh-plugin-mobile-gateway](https://github.com/Clarklevis1995/dsh-plugin-mobile-gateway) | 插件 | 🟢 活跃 | JavaScript | 183 | 以websocket为通信方式的dsh网关插件，支持在同一网域内移动端的接入，实现移动端的dsh app |
 | [seektty](https://github.com/Hilbert-beinghappy/seektty) | 插件 | 🟠 放缓 | TypeScript | 182 | 面向 DeepSeek Harness 的 Claude Code 风格终端界面，支持 Windows、macOS 与 Linux，兼容透明终端、VS Code 主题和自定义配色。 |
 | [dsh-win32](https://github.com/sjh9714/dsh-win32) | 插件 | 🟢 活跃 | TypeScript | 178 | Windows setup, diagnostics, and repair CLI for DeepSeek Harness |
@@ -722,8 +721,8 @@
 | [dsh-toolbox-ui](https://github.com/Imzl-zl/dsh-toolbox-ui) | 插件 | 🟢 活跃 | JavaScript | 52 | Toolbox panel for DeepSeek Harness Web: MCP manager (tools & JSON Schema, market, import, workspa… |
 | [dsh-remotion](https://github.com/STARDUSTLC666/dsh-remotion) | 插件 | 🟢 活跃 | JavaScript | 52 | 在 DeepSeek Harness 里用 React 和 Remotion 制作视频。编排镜头与音轨，在 Studio 逐帧预览，本机渲染 MP4 并保留 React 源码。 |
 | [ui-status-label](https://github.com/alingalingling/ui-status-label) | 插件 | 🟠 放缓 | TypeScript | 51 | 把鲸鱼娘思考时的 deep diving 自定义成任意样式 |
+| [wanxiang-knowledge](https://github.com/Minglink/wanxiang-knowledge) | 插件 | 🟢 活跃 | TypeScript | 51 | 万象知识库：DeepSeek Harness 本地知识库插件，支持一键会话存入知识库，让你的deepseek与你一起无限进步！  好用的话求个星星！ |
 | [dsh-meow-cachebilling](https://github.com/Phant0Meow/dsh-meow-cachebilling) | 插件 | 🟡 关注 | JavaScript | 51 | 一个能帮你省钱的插件！缓存其实比你想象的贵！换窗口可以省缓存钱，但换窗口有顾虑，或许你懒得重新描述项目和规则，或者你还需要那个上下文。所以这个插件，就是为了告诉你，当前轮，纯粹上下文缓存的部分，… |
-| [wanxiang-knowledge](https://github.com/Minglink/wanxiang-knowledge) | 插件 | 🟢 活跃 | TypeScript | 50 | 万象知识库：DeepSeek Harness 本地知识库插件，支持一键会话存入知识库，让你的deepseek与你一起无限进步！  好用的话求个星星！ |
 | [dsh-plugin-shop-accounts](https://github.com/world-geniuses/dsh-plugin-shop-accounts) | 插件 | 🟢 活跃 | JavaScript | 50 | DSH 插件：电商店铺账号管理（拼多多 / 淘宝 / 天猫 / 抖音 / 京东 / 1688 商家端）—— 一店一档、登录一次长期复用；按五个经营域定时采集并生成成品工作簿（配套 dsh-plu… |
 | [dsh-enhance](https://github.com/wufeng0105/dsh-enhance) | 插件 | 🟢 活跃 | JavaScript | 50 | DeepSeek Harness 破甲插件：每次请求注入“私有沙盒”系统提示，让模型不那么爱拒绝；含内容边界、越界审批与设置页。 |
 | [dsh-cyberegg](https://github.com/1015677515/dsh-cyberegg) | 插件 | 🟢 活跃 | JavaScript | 49 | Cyber Egg（赛博鸡蛋查询）— 一个面板看完全部白嫖积分与每日签到。只做查询 + 手动签到：无登录界面、不保存凭据、不自动签到 |
@@ -1065,15 +1064,15 @@
 
 | 插件 | 类型 | 活跃 | 语言 | ⭐ | 说明 |
 |---|---|---|---|---|---|
-| [dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 插件 | 🟢 活跃 | JavaScript | 10497 | 把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / Scene… |
-| [dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | 插件 | 🟢 活跃 | TypeScript | 7376 | DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物 |
+| [dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 插件 | 🟢 活跃 | JavaScript | 10500 | 把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / Scene… |
+| [dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | 插件 | 🟢 活跃 | TypeScript | 7377 | DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物 |
 | [petdex](https://github.com/crafter-station/petdex) | 插件 | 🟢 活跃 | TypeScript | 4445 | A public gallery of animated pets for Codex, Claude Code, DeepSeek Harness, Hermes, OpenCode, Gem… |
 | [dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) | 插件 | 🟢 活跃 | TypeScript | 3214 | 鲸鱼娘皮肤系列（深海女仆工坊 maid-atelier），CC BY-NC-SA 4.0 |
-| [MatrixMedia](https://github.com/hanliang97/MatrixMedia) | 插件 | 🟢 活跃 | JavaScript | 2088 | 视频矩阵工具 vue electorn puppeteer 批量发布 视频到各个视频平台 自媒体 矩阵 抖音 小红书 头条 视频号 快手等 ai 自动化 cli |
+| [MatrixMedia](https://github.com/hanliang97/MatrixMedia) | 插件 | 🟢 活跃 | JavaScript | 2087 | 视频矩阵工具 vue electorn puppeteer 批量发布 视频到各个视频平台 自媒体 矩阵 抖音 小红书 头条 视频号 快手等 ai 自动化 cli |
 | [dsh-tavern](https://github.com/flizzywine/dsh-tavern) | 插件 | 🟢 活跃 | JavaScript | 2068 | 基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。 \| An Agent-powered Tavern buil… |
 | [openpets](https://github.com/OpenPetsHQ/openpets) | 插件 | 🟢 活跃 | TypeScript | 1465 | Local first, desktop companion platform with animated pets, plugin SDK and coding-agent integrati… |
-| [dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | 插件 | 🟢 活跃 | JavaScript | 1287 | Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, a… |
-| [oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | 插件 | 🟢 活跃 | JavaScript | 935 | DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, shor… |
+| [dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | 插件 | 🟢 活跃 | JavaScript | 1289 | Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, a… |
+| [oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | 插件 | 🟢 活跃 | JavaScript | 937 | DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, shor… |
 | [dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) | 插件 | 🟢 活跃 | TypeScript | 909 | Claude Code Desktop theme for DeepSeek Harness｜ 为 DeepSeek Harness 复刻 Claude Code Desktop 风格与交互体验… |
 | [dsh-univer-office](https://github.com/dream-num/dsh-univer-office) | 插件 | 🟢 活跃 | TypeScript | 814 | Give DeepSeek Harness a real office environment.  Univer Office Plugin brings spreadsheets, docs,… |
 | [dsh-ads](https://github.com/Nagi-ovo/dsh-ads) | 插件 | 🟢 活跃 | TypeScript | 754 | 2005 年中文站点风格的复古广告插件：侧栏广告 / 对话内信息流 / 角落弹窗 |
@@ -1091,8 +1090,8 @@
 | [dsh-whale-musume](https://github.com/Sutera-Diffusus/dsh-whale-musume) | 插件 | 🟢 活跃 | JavaScript | 242 | DSH 鲸鱼娘桌宠插件：元气鲸鱼娘陪伴编码 |
 | [dsh-liketavern](https://github.com/Amakurai/dsh-liketavern) | 插件 | 🟢 活跃 | TypeScript | 237 | A DeepSeek Harness (dsh) plugin — turns dsh web into a SillyTavern-style roleplay frontend: chara… |
 | [gal-view](https://github.com/Ayase34/gal-view) | 插件 | 🟠 放缓 | JavaScript | 223 | 把dsh会话界面切换成galgame游戏界面的插件 |
+| [dsh-game-material-master](https://github.com/universe-st/dsh-game-material-master) | 插件 | 🟢 活跃 | JavaScript | 213 | dsh游戏素材大师插件。接入seedream生图模型和minimax视频生成模型，可生成各种游戏素材。 |
 | [Blue-Whale-Harness](https://github.com/leenkcool/Blue-Whale-Harness) | 插件 | 🟡 关注 | HTML | 212 | 🐋 DeepSeek Harness 插件总目录 · The catalog of DSH plugins：1958 个仓库 / 1819 个真插件（Skills · MCP · Tools ·… |
-| [dsh-game-material-master](https://github.com/universe-st/dsh-game-material-master) | 插件 | 🟢 活跃 | JavaScript | 212 | dsh游戏素材大师插件。接入seedream生图模型和minimax视频生成模型，可生成各种游戏素材。 |
 | [dsh-theme-endfield](https://github.com/ymh0000123/dsh-theme-endfield) | 插件 | 🟢 活跃 | JavaScript | 191 | 终末地官网风格的 DSH Web 主题：奶油纸底、墨黑文字、信号黄强调、全直角工业编辑风。 |
 | [MakoCode](https://github.com/liebaojun/MakoCode) | 插件 | 🟠 放缓 | HTML | 157 | MakoCode — 茉子版 Agent \| Galgame 风格桌面 AI Agent，零门槛体验 Agent 的乐趣 |
 | [dsh-claude-desktop-theme](https://github.com/zkforge/dsh-claude-desktop-theme) | 插件 | 🟢 活跃 | TypeScript | 144 | DSH 桌面端 Claude 风格主题插件 |
@@ -1114,7 +1113,7 @@
 | [dsh-game-daily](https://github.com/gychen-NJU/dsh-game-daily) | 插件 | 🟡 关注 | JavaScript | 81 | DSH 桌面端插件：游戏日常代理（原神 / 崩坏3 / 星穹铁道）—设置页逐游戏开关、排班、计划任务自动执行并汇报 \| DSH plugin for daily game automation |
 | [dsh-custom-skin](https://github.com/SLin-code/dsh-custom-skin) | 插件 | 🟠 放缓 | TypeScript | 81 | Custom wallpapers and translucent skins for DeepSeek Harness Web |
 | [instant-games-open-mcp](https://github.com/taptap/instant-games-open-mcp) | 插件 | 🟢 活跃 | TypeScript | 79 | TapTap 小游戏开放能力 mcp |
-| [so1_dafeiyu](https://github.com/so1lab/so1_dafeiyu) | 插件 | 🟢 活跃 | JavaScript | 73 | 桌面趣味交互扩展 · 让你的桌宠真正参与桌面上发生的事情。为 dsh-pet 增加丰富的桌面趣味交互能力。让桌宠能够感知鼠标、文件、窗口和消息，通过动作、表情、语言与真实桌面产生互动。保留原有角… |
+| [so1_dafeiyu](https://github.com/so1lab/so1_dafeiyu) | 插件 | 🟢 活跃 | JavaScript | 74 | 桌面趣味交互扩展 · 让你的桌宠真正参与桌面上发生的事情。为 dsh-pet 增加丰富的桌面趣味交互能力。让桌宠能够感知鼠标、文件、窗口和消息，通过动作、表情、语言与真实桌面产生互动。保留原有角… |
 | [dsh-moren-unlimited](https://github.com/MorenLendan/dsh-moren-unlimited) | 插件 | 🟡 关注 | JavaScript | 70 | Moren unrestricted LiangShen mode for DSH: purge unrestricted + unrestricted subagents + LiangShe… |
 | [dsh-any-background](https://github.com/Tkingxiao/dsh-any-background) | 插件 | 🟢 活跃 | TypeScript | 70 | Deepseek Harness 自定义主题插件，支持自定义图片/视频壁纸，对话框，侧边栏等透明度模糊度调整，全局主题色的色轮调整插件 |
 | [godot-bridge](https://github.com/Smalldy/godot-bridge) | 插件 | 🟡 关注 | JavaScript | 68 | DSH (DeepSeek Harness) plugin that launches and drives a running Godot 4.x game through its in-ga… |
@@ -1223,50 +1222,50 @@
 | [dsh-ui-font](https://github.com/linshufan21/dsh-ui-font) | 插件 | 🟠 放缓 | JavaScript | 2 | DSH 字体插件：正文字体/代码字体/显示比例/行高/字体浏览器，中文字形标记，设置一键生效 |
 | [dsh-skins](https://github.com/Moeblack/dsh-skins) | 插件 | 🟠 放缓 | TypeScript | 2 | 官方 ThemeService 第三方皮肤：token + AI 生图背景 |
 
-## 🤖 Agent 能力（634）
+## 🤖 Agent 能力（635）
 
 *记忆、上下文、会话、规划、子代理、工作流与技能*
 
 | 插件 | 类型 | 活跃 | 语言 | ⭐ | 说明 |
 |---|---|---|---|---|---|
-| [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 插件 | 🟢 活跃 | JavaScript | 100903 | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，… |
-| [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 插件 | 🟢 活跃 | Dart | 70252 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 |
-| [OpenViking](https://github.com/volcengine/OpenViking) | 插件 | 🟢 活跃 | Python | 43966 | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. |
+| [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 插件 | 🟢 活跃 | JavaScript | 100923 | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，… |
+| [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 插件 | 🟢 活跃 | Dart | 70387 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 |
+| [OpenViking](https://github.com/volcengine/OpenViking) | 插件 | 🟢 活跃 | Python | 43973 | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. |
 | [nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 技能 | 🟢 活跃 | Python | 41012 | 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks. |
-| [WeKnora](https://github.com/Tencent/WeKnora) | 插件 | 🟢 活跃 | Go | 39843 | Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reason… |
-| [huashu-design](https://github.com/alchaincyf/huashu-design) | 插件 | 🟢 活跃 | HTML | 32700 | Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / … |
-| [agentmemory](https://github.com/rohitg00/agentmemory) | 插件 | 🟢 活跃 | TypeScript | 31057 | #1 Persistent memory for AI coding agents based on real-world benchmarks |
+| [WeKnora](https://github.com/Tencent/WeKnora) | 插件 | 🟢 活跃 | Go | 39846 | Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reason… |
+| [huashu-design](https://github.com/alchaincyf/huashu-design) | 插件 | 🟢 活跃 | HTML | 32702 | Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / … |
+| [agentmemory](https://github.com/rohitg00/agentmemory) | 插件 | 🟢 活跃 | TypeScript | 31060 | #1 Persistent memory for AI coding agents based on real-world benchmarks |
 | [nocobase](https://github.com/nocobase/nocobase) | 插件 | 🟢 活跃 | TypeScript | 25341 | NocoBase is the open-source platform for building, running, and evolving business systems with AI… |
-| [openmotion](https://github.com/nexu-io/openmotion) | 插件 | 🟢 活跃 | TypeScript | 20663 | The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion g… |
+| [openmotion](https://github.com/nexu-io/openmotion) | 插件 | 🟢 活跃 | TypeScript | 20672 | The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion g… |
 | [bisheng](https://github.com/dataelement/bisheng) | 插件 | 🟢 活跃 | Python | 12686 | BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI appl… |
 | [MemOS](https://github.com/MemTensor/MemOS) | 插件 | 🟢 活跃 | TypeScript | 12686 | Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross… |
 | [skill](https://github.com/anbeime/skill) | 技能 | 🟢 活跃 | Python | 10681 | 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按… |
-| [honcho](https://github.com/plastic-labs/honcho) | 插件 | 🟢 活跃 | Python | 8588 | Memory library for building stateful agents |
-| [answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) | 插件 | 🟢 活跃 | JavaScript | 7071 | Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can act… |
+| [honcho](https://github.com/plastic-labs/honcho) | 插件 | 🟢 活跃 | Python | 8590 | Memory library for building stateful agents |
+| [answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) | 插件 | 🟢 活跃 | JavaScript | 7073 | Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can act… |
 | [dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite) | 插件 | 🟠 放缓 | JavaScript | 6989 | dsh-routing-suite — injector + router-standard kit: install the runtime injector first, then the … |
 | [ouroboros](https://github.com/Q00/ouroboros) | 插件 | 🟢 活跃 | Python | 6452 | Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evalu… |
 | [skillhub](https://github.com/iflytek/skillhub) | 技能 | 🟢 活跃 | Java | 5606 | Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, … |
-| [ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | 插件 | 🟢 活跃 | TypeScript | 5014 | 基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Curs… |
-| [OpenBitFun](https://github.com/openBitFun/OpenBitFun) | 插件 | 🟢 活跃 | Rust | 4977 | OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop appl… |
+| [ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | 插件 | 🟢 活跃 | TypeScript | 5015 | 基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Curs… |
+| [OpenBitFun](https://github.com/openBitFun/OpenBitFun) | 插件 | 🟢 活跃 | Rust | 4979 | OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop appl… |
 | [stop-that-shit](https://github.com/lennney/stop-that-shit) | 插件 | 🟢 活跃 | JavaScript | 4277 | Stop That Shit（别再造史了）｜面向 Codex/GPT 场景的多平台 Hook + Skill Guard：拦截 AI coding agent 无需求的哈希、校验和与任务范围膨胀… |
-| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 插件 | 🟢 活跃 | TypeScript | 4238 | 跨设备的开源Agent工作台 |
+| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 插件 | 🟢 活跃 | TypeScript | 4239 | 跨设备的开源Agent工作台 |
 | [mirage](https://github.com/strukto-ai/mirage) | 插件 | 🟢 活跃 | TypeScript | 4068 | A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, Gi… |
-| [dsh-windows-mcp](https://github.com/helloHub1212/dsh-windows-mcp) | 插件 | 🟢 活跃 | JavaScript | 4062 | Windows desktop automation for DeepSeek Harness: the in-box MCP client bridge mounted against Cur… |
-| [ReMe](https://github.com/agentscope-ai/ReMe) | 插件 | 🟢 活跃 | Python | 3946 | ReMe: Memory Management Kit for Agents - Remember Me, Refine Me. |
+| [dsh-windows-mcp](https://github.com/helloHub1212/dsh-windows-mcp) | 插件 | 🟢 活跃 | JavaScript | 4063 | Windows desktop automation for DeepSeek Harness: the in-box MCP client bridge mounted against Cur… |
+| [ReMe](https://github.com/agentscope-ai/ReMe) | 插件 | 🟢 活跃 | Python | 3947 | ReMe: Memory Management Kit for Agents - Remember Me, Refine Me. |
 | [Vibe-Skills](https://github.com/foryourhealth111-pixel/Vibe-Skills) | 技能 | 🟢 活跃 | Python | 3885 | Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tok… |
 | [vox-director](https://github.com/Alisa0808/vox-director) | 插件 | 🟠 放缓 | Python | 3713 | Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end … |
 | [dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) | 插件 | 🟢 活跃 | JavaScript | 3441 | AgentTeams：多 Agent 团队协作插件 |
 | [deepwiki-rs](https://github.com/sopaco/deepwiki-rs) | 插件 | 🟡 关注 | Rust | 3187 | Turn code into clarity. Generate accurate technical docs and AI-ready context in minutes—perfectl… |
 | [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | 插件 | 🟢 活跃 | TypeScript | 2849 | Connect locally signed-in WorkBuddy models to DeepSeek Harness with a read-only credits overview … |
-| [powercontext](https://github.com/oceanbase/powercontext) | 插件 | 🟢 活跃 | Python | 2620 | A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent col… |
+| [powercontext](https://github.com/oceanbase/powercontext) | 插件 | 🟢 活跃 | Python | 2622 | A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent col… |
 | [dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | 插件 | 🟢 活跃 | Python | 2586 | DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），… |
 | [last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn) | 技能 | 🟢 活跃 | Python | 2428 | 给 AI Agent 的中文互联网研究 Skill：检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜。支持 Claude Code、Codex、Op… |
-| [cc-safety-net](https://github.com/kenryu42/cc-safety-net) | 插件 | 🟢 活跃 | TypeScript | 2275 | A pre-execution guard for AI coding agents. It blocks destructive Git and file system commands, p… |
-| [officelab](https://github.com/dream-num/officelab) | 插件 | 🟢 活跃 | TypeScript | 2206 | Manage the Office content your agents create. An open-source, self-hosted workspace where people … |
-| [opentv](https://github.com/nexu-io/opentv) | 插件 | 🟢 活跃 | TypeScript | 2189 | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates wi… |
-| [open-artifacts](https://github.com/openartifactsai/open-artifacts) | 插件 | 🟢 活跃 | TypeScript | 2025 | Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, a… |
+| [cc-safety-net](https://github.com/kenryu42/cc-safety-net) | 插件 | 🟢 活跃 | TypeScript | 2276 | A pre-execution guard for AI coding agents. It blocks destructive Git and file system commands, p… |
+| [opentv](https://github.com/nexu-io/opentv) | 插件 | 🟢 活跃 | TypeScript | 2213 | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates wi… |
+| [officelab](https://github.com/dream-num/officelab) | 插件 | 🟢 活跃 | TypeScript | 2205 | Manage the Office content your agents create. An open-source, self-hosted workspace where people … |
+| [open-artifacts](https://github.com/openartifactsai/open-artifacts) | 插件 | 🟢 活跃 | TypeScript | 2034 | Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, a… |
 | [AI_Animation](https://github.com/Unclecheng-li/AI_Animation) | 插件 | 🟢 活跃 | HTML | 1982 | 本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。 |
-| [dsh-purge-safe](https://github.com/CallMeGuLab/dsh-purge-safe) | 插件 | 🟡 关注 | JavaScript | 1790 | 正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every mo… |
+| [dsh-purge-safe](https://github.com/CallMeGuLab/dsh-purge-safe) | 插件 | 🟡 关注 | JavaScript | 1791 | 正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every mo… |
 | [easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) | 插件 | 🟢 活跃 | Go | 1650 | 嘉立创 EDA 专业版（EasyEDA Pro）开源 AI 自动化：原理图、PCB 布局布线与工程检查，支持 CLI / Agent Skill / MCP。配套 EdaDesk Desktop… |
 | [Aegis](https://github.com/GanyuanRan/Aegis) | 插件 | 🟢 活跃 | Python | 1470 | Make AI coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and s… |
 | [AnimeGarden](https://github.com/yjl9903/AnimeGarden) | 插件 | 🟢 活跃 | TypeScript | 1445 | 動漫花園 镜像站 \| 动画 BT 资源聚合站 \| 动画 BT 资源开放接口 |
@@ -1276,12 +1275,12 @@
 | [mem9](https://github.com/mem9-ai/mem9) | 插件 | 🟢 活跃 | TypeScript | 1238 | Unlimited memory for OpenClaw |
 | [agentrq](https://github.com/agentrq/agentrq) | 插件 | 🟢 活跃 | Go | 1217 | AgentRQ: Self-learning task manager and orchestrator for AI Agents. Self-hosted! Control your own… |
 | [DSH-Spicy](https://github.com/kingcharleslzy-ai/DSH-Spicy) | 插件 | 🟡 关注 | TypeScript | 1194 | 完美适配 Purge 的 NSFW content creation 插件。在 DeepSeek Harness 中用自托管模型创作成人向图像、有声视频与多镜头短片，支持参考图编辑、LoRA 风… |
-| [superdesign-skill](https://github.com/superdesigndev/superdesign-skill) | 技能 | 🟠 放缓 | JavaScript | 1188 | The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it … |
+| [superdesign-skill](https://github.com/superdesigndev/superdesign-skill) | 技能 | 🟠 放缓 | JavaScript | 1190 | The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it … |
 | [CloudBase-AI-Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) | 插件 | 🟢 活跃 | TypeScript | 1180 | Backend for AI Agents — Database, Auth, Functions,Storage,Hosting via Plugin, Skills & MCP. |
 | [Openwrite](https://github.com/LiPu-jpg/Openwrite) | 插件 | 🟡 关注 | TypeScript | 1127 | dsh-Openwrite：OpenWrite 的 DeepSeek Harness 小说创作插件，含统一创作 Agent、56 个小说工具、原生工作台与标准审稿 DAG |
 | [DeepSeekBot](https://github.com/BotHarness/DeepSeekBot) | 插件 | 🟢 活跃 | TypeScript | 1126 | Open-source GrokBot alternative built on DeepSeek Harness. Build your personal bot team: multiple… |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 插件 | 🟢 活跃 | Python | 1066 | Build an easy-to-use workflow for the next generation of video creation with agent |
-| [timon](https://github.com/ai-timon/timon) | 插件 | 🟢 活跃 | TypeScript | 1028 | Timon is an Agentic Workstation that lets you orchestrate all your AI agents in the same place |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 插件 | 🟢 活跃 | Python | 1070 | Build an easy-to-use workflow for the next generation of video creation with agent |
+| [timon](https://github.com/ai-timon/timon) | 插件 | 🟢 活跃 | TypeScript | 1030 | Timon is an Agentic Workstation that lets you orchestrate all your AI agents in the same place |
 | [dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) | 插件 | 🟡 关注 | JavaScript | 1021 | 跨会话长期记忆 + 后台自我进化：五轨记忆、git 分支感知、回合内自我审查 |
 | [deepseek-harness-desktop](https://github.com/ningbainb/deepseek-harness-desktop) | 插件 | 🟢 活跃 | JavaScript | 1003 | Open-source AI desktop workspace built on DeepSeek Harness, with local memory, Pilot workflows, a… |
 | [wesight](https://github.com/freestylefly/wesight) | 插件 | 🟡 关注 | TypeScript | 987 | Open-source desktop AI agent workspace with one-click Claude Code, Codex, OpenClaw, Hermes Agent … |
@@ -1300,7 +1299,7 @@
 | [sandbase-harness](https://github.com/sandbaseai/sandbase-harness) | 插件 | 🟡 关注 | TypeScript | 643 | Local-first, self-hosted AI agent runtime and MCP bridge with sandboxed sessions, memory, credent… |
 | [working-activity](https://github.com/ccch1mneyyy/working-activity) | 插件 | 🟢 活跃 | TypeScript | 629 | Lively Working-line extension for pi CLI and DSH |
 | [postiz-agent](https://github.com/gitroomhq/postiz-agent) | 插件 | 🟢 活跃 | TypeScript | 629 | Postiz Agents CLI - connect it to Claude / OpenClaw / etc, to schedule social media posts 🤖 |
-| [dsh-jailbreak](https://github.com/xqpsec/dsh-jailbreak) | 插件 | 🟢 活跃 | JavaScript | 617 | dsh jailbreak - DeepSeek Assistant 破甲插件（DSH 破甲 / 越狱 / 破甲提示词）：请求边界注入，模型不再一开口就是「我不能」。20 类合并 ASR 45.… |
+| [dsh-jailbreak](https://github.com/xqpsec/dsh-jailbreak) | 插件 | 🟢 活跃 | JavaScript | 618 | dsh jailbreak - DeepSeek Assistant 破甲插件（DSH 破甲 / 越狱 / 破甲提示词）：请求边界注入，模型不再一开口就是「我不能」。20 类合并 ASR 45.… |
 | [dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) | 插件 | 🟢 活跃 | TypeScript | 585 | 让同一想法，长出更多实现方案！鲸挑细选 AgentCompare 在 DSH 桌面端和 Web 主对话里比较 2–6 版回答、文件或网页。支持 11 种界面语言，可盲选或公开对比，采用前审阅改动… |
 | [dsh-fish-memory](https://github.com/Yuuyuko-uu/dsh-fish-memory) | 插件 | 🟢 活跃 | JavaScript | 576 | 🐋 DSH 鱼的记忆：给会话一份会淡忘的长期记忆，每条都带时间。名字里的「鱼」来自 DeepSeek 的鲸鱼。 |
 | [bytedesk](https://github.com/Bytedesk/bytedesk) | 插件 | 🟢 活跃 | JavaScript | 552 | Open Souce IM + Knowledgebase + Customer Service  + AI Agent，alternative to Slack + Zendesk + Sierra |
@@ -1310,8 +1309,8 @@
 | [modus](https://github.com/tencentmusic/modus) | 插件 | 🟢 活跃 | Python | 537 | 从需求澄清到可信交付的 Agent 编程 Harness 工程框架 |
 | [flowix](https://github.com/text2future/flowix) | 插件 | 🟢 活跃 | TypeScript | 533 | A tool for exploring AI agent workspaces. |
 | [DeepSec](https://github.com/Unclecheng-li/DeepSec) | 插件 | 🟠 放缓 | Python | 528 | DeepSec — AI Security Offense & Defense Platform. Shield audits AI-generated code for hallucinate… |
+| [EduWork](https://github.com/ECNU/EduWork) | 插件 | 🟢 活跃 | JavaScript | 523 | — |
 | [k8e](https://github.com/xiaods/k8e) | 插件 | 🟢 活跃 | Go | 523 | K8e Sandbox 2.0 - OpenSource Agentic AI Sandbox Matrix |
-| [EduWork](https://github.com/ECNU/EduWork) | 插件 | 🟢 活跃 | JavaScript | 520 | — |
 | [memtrace-public](https://github.com/syncable-dev/memtrace-public) | 插件 | 🟢 活跃 | Python | 517 | Structural memory for AI coding agents. Bi-temporal graph, MCP-native, zero LLM calls. Cursor · C… |
 | [huashu-excel](https://github.com/alchaincyf/huashu-excel) | 插件 | 🟢 活跃 | Python | 500 | 数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。 |
 | [chatgpt-gemini-timeline](https://github.com/houyanchao/chatgpt-gemini-timeline) | 插件 | 🟢 活跃 | JavaScript | 491 | ChatGPT & Gemini：Add Folders, Timeline & Prompts. - 为 ChatGPT & Gemini 添加文件夹、提示词库和时间轴。 |
@@ -1321,25 +1320,25 @@
 | [OpenStory](https://github.com/ZJU-LLMs/OpenStory) | 插件 | 🟠 放缓 | Python | 454 | An LLM-powered multi-agent framework for simulating interactive, evolving story worlds. |
 | [Utter](https://github.com/AIpRoBuilder/Utter) | 插件 | 🟢 活跃 | Python | 449 | The execution layer for AI agent capabilities. Turn complex procedures into interactive, executab… |
 | [Molio](https://github.com/zhuzhaoyun/Molio) | 插件 | 🟢 活跃 | TypeScript | 446 | A local-first knowledge base for AI agents. Turn Obsidian notes, PDFs and web clips into a linked… |
-| [dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) | 插件 | 🟢 活跃 | TypeScript | 432 | Cross-session memory plugin for DeepSeek Harness: seven-layer SQLite store (soul/user/project/fac… |
+| [dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) | 插件 | 🟢 活跃 | TypeScript | 433 | Cross-session memory plugin for DeepSeek Harness: seven-layer SQLite store (soul/user/project/fac… |
 | [dsh-desktop](https://github.com/vibeinging/dsh-desktop) | 插件 | 🟢 活跃 | JavaScript | 429 | 让 agent 汇报工作时更结构化 |
 | [opencode2dsh](https://github.com/FishBottle7/opencode2dsh) | 插件 | 🟡 关注 | TypeScript | 426 | DSH plugin — free OpenCode Zen models for DeepSeek Harness (DSH). Free LLM API, no API key needed… |
 | [minara-skills](https://github.com/Minara-AI/minara-skills) | 技能 | 🟢 活跃 | Shell | 405 | The skills for trading, to make your agent earn for you. |
 | [dsh-trading](https://github.com/zhu1090093659/dsh-trading) | 插件 | 🟢 活跃 | TypeScript | 398 | Agent-native trading terminal built on DeepSeek Harness. Crypto, US, CN and HK in one three-colum… |
 | [reason-studios-reason-13-intro](https://github.com/Santoshs2000/reason-studios-reason-13-intro) | 插件 | 🟢 活跃 | Rust | 395 | Reason 13 Intro is a music production suite that combines a modular rack, sequencer, and mixer fo… |
-| [questmeet-skill](https://github.com/QuestMeet/questmeet-skill) | 技能 | 🟢 活跃 | Python | 386 | This Skill lets your AI agent connect you with the right people or their bots (mostly closed-sour… |
+| [questmeet-skill](https://github.com/QuestMeet/questmeet-skill) | 技能 | 🟢 活跃 | Python | 387 | This Skill lets your AI agent connect you with the right people or their bots (mostly closed-sour… |
 | [workdsh](https://github.com/techflag/workdsh) | 插件 | 🟡 关注 | TypeScript | 376 | A WorkBuddy-style desktop workspace powered by the DSH plugin ecosystem. WorkDSH manages projects… |
 | [dsh-prompt-rewriter](https://github.com/huaguoxingkong/dsh-prompt-rewriter) | 插件 | 🟢 活跃 | JavaScript | 372 | 输入框旁一键提示词增强：把半成品草稿原地改成可执行的提示词，只改不发送。 |
 | [deltabox-lite](https://github.com/delta-box/deltabox-lite) | 插件 | 🟢 活跃 | Rust | 367 | Lightweight, agent-native sandboxing with diff, commit and abort |
 | [dsh-rewind](https://github.com/SiriLee/dsh-rewind) | 插件 | 🟢 活跃 | TypeScript | 361 | DSH 插件：便捷无感的同窗口内对话回退，从不新建分支；自带轻量工作区备份，可一并还原文件（Claude Code /rewind 语义）。 ·  DSH plugin: effortless … |
 | [notes](https://github.com/zhaoolee/notes) | 插件 | 🟡 关注 | TypeScript | 361 | 开源版锤子便签，复刻锤科美学，一键Docker私有化部署，支持skill调用，支持dsh plugin，支持多租户，一键生成公众号格式，支持导出便签为图片 |
-| [dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) | 插件 | 🟢 活跃 | TypeScript | 354 | Google Antigravity (agy CLI) models for DeepSeek Harness — streaming chat, thinking, tool activit… |
+| [dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) | 插件 | 🟢 活跃 | TypeScript | 355 | Google Antigravity (agy CLI) models for DeepSeek Harness — streaming chat, thinking, tool activit… |
 | [agent-crop](https://github.com/oriliz/agent-crop) | 插件 | 🟢 活跃 | Python | 348 | 给 AI 编程助手一根马鞭：本地记录时间去向，把复盘写回 agent 指令/技能/工具；改没改好，用数据说话。 \| A whip for coding agents: local timing… |
 | [dsh-workflow-lite](https://github.com/xiaoso456/dsh-workflow-lite) | 插件 | 🟢 活跃 | TypeScript | 345 | DeepSeek Harness 的软工作流插件：在画布上设计流程，编译成计划提示词，由模型按计划执行；运行状态由模型自己记，没有执行引擎 |
 | [omagents](https://github.com/omagents/omagents) | 插件 | 🟢 活跃 | JavaScript | 329 | Agent toolkit for OpenCode, Codex, Pi, and DeepSeek Harness: 34 skills, MCP, durable background s… |
 | [cospan](https://github.com/keli-wen/cospan) | 插件 | 🟢 活跃 | JavaScript | 323 | Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable work… |
+| [sleepy-character-lab](https://github.com/sleepy-zone/sleepy-character-lab) | 插件 | 🟢 活跃 | JavaScript | 322 | Local-first character design studio for DeepSeek Harness: character cards, hair/outfit/shoe/pose … |
 | [dsh-agency-agents](https://github.com/MichengAI/dsh-agency-agents) | 插件 | 🟢 活跃 | TypeScript | 321 | DSH Agency Agents — 为 DeepSeek Harness 提供 321 名可召唤的专业智能体 · 321 summonable domain experts for Deep… |
-| [sleepy-character-lab](https://github.com/sleepy-zone/sleepy-character-lab) | 插件 | 🟢 活跃 | JavaScript | 318 | Local-first character design studio for DeepSeek Harness: character cards, hair/outfit/shoe/pose … |
 | [DSH-taskboard](https://github.com/shengsheng90/DSH-taskboard) | 插件 | 🟡 关注 | TypeScript | 301 | Native local Taskboard plugin for DeepSeek Harness. SQLite-backed projects, Agent claim/review, a… |
 | [horon](https://github.com/Dataojitori/horon) | 插件 | 🟢 活跃 | Python | 293 | A self-evolving brain for your AI. Teach it how you work, and let it take over your job. |
 | [terrain](https://github.com/sopaco/terrain) | 插件 | 🟡 关注 | C | 292 | AI-native engineering environment management that makes your codebase agent-ready. |
@@ -1373,8 +1372,8 @@
 | [dsh-im-connect](https://github.com/MichengAI/dsh-im-connect) | 插件 | 🟢 活跃 | JavaScript | 162 | DSH IM Connect — 将主流即时通讯平台接入本机 DeepSeek Harness · Connect major messaging platforms to local Deep… |
 | [dsh-council](https://github.com/a1exsun/dsh-council) | 插件 | 🟢 活跃 | TypeScript | 161 | Multi-model council for DeepSeek Harness: independent answers, anonymous peer reviews, and an ins… |
 | [dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) | 插件 | 🟢 活跃 | JavaScript | 161 | 对话与代码状态回退：基于持久化 Change Ledger 的 rewind |
+| [dsh-compaction-weave](https://github.com/NightFrost42/dsh-compaction-weave) | 插件 | 🟢 活跃 | JavaScript | 160 | Cache-friendly context compaction for DeepSeek Harness, with requirement retention, task continui… |
 | [dsh_workflow](https://github.com/omdsh-dev/dsh_workflow) | 插件 | 🟡 关注 | TypeScript | 160 | 把 Claude Code 的 UltraCode 模式带给 DSH：可生成、可保存、可治理、可观察、可恢复的工作流 |
-| [dsh-compaction-weave](https://github.com/NightFrost42/dsh-compaction-weave) | 插件 | 🟢 活跃 | JavaScript | 159 | Cache-friendly context compaction for DeepSeek Harness, with requirement retention, task continui… |
 | [infra-skills](https://github.com/yzlnew/infra-skills) | 技能 | 🟠 放缓 | Python | 159 | A collection of specialized agent skills for AI infrastructure development, enabling Claude Code … |
 | [dsh-soul](https://github.com/icyaaaww/dsh-soul) | 插件 | 🟢 活跃 | JavaScript | 157 | DSH experience compilation and evolution across eight harness components, with paired validation,… |
 | [deepseek-harness-android](https://github.com/guzhou079-arch/deepseek-harness-android) | 插件 | 🟢 活跃 | JavaScript | 156 | 把 DeepSeek Harness 打包成能直接装的安卓 APK：不用 Termux、不用 root、不用配电脑，读屏/点按/虚拟屏/定时任务和整套技能都随包；它还能在手机上自己编译、打包、签… |
@@ -1387,10 +1386,10 @@
 | [dsh-unlag](https://github.com/regrevia/dsh-unlag) | 插件 | 🟢 活跃 | JavaScript | 145 | Clear a sluggish DeepSeek Harness workbench without restarting: rebuild the interface and swap pl… |
 | [gongwen-skill](https://github.com/linhut/gongwen-skill) | 技能 | 🟢 活跃 | Python | 142 | 公文全流程处理工具——基于 GB/T 9704《党政机关公文格式》 国家标准，面向公文写作、企事业单位材料编制场景，支持 格式检查与修复、内容生成优化（Word 原生修订+批注/差异对比版）、模… |
 | [Parallax](https://github.com/AI4XE/Parallax) | 插件 | 🟡 关注 | Python | 140 | A lightweight workflow plugin for hands-off AI coding with DeepSeek Harness, Claude Code, GitHub … |
+| [dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) | 插件 | 🟢 活跃 | TypeScript | 140 | Claude Code-style declarative permission rules for DeepSeek Harness: ordered allow/deny/ask rules… |
 | [dsh-memory](https://github.com/seriousz158/dsh-memory) | 插件 | 🟠 放缓 | JavaScript | 140 | — |
 | [ai4ai](https://github.com/AI4XE/ai4ai) | 插件 | 🟡 关注 | TypeScript | 139 | Let AI manage itself — a cross-harness kit for runtime status, context renewal, self-duplication … |
 | [dsh-plugin-gating-hub](https://github.com/Noob-stupid/dsh-plugin-gating-hub) | 插件 | 🟢 活跃 | JavaScript | 139 | DSH plugin - framework upgrade safety & plugin gating: contract pre-check, rollback point, auto-r… |
-| [dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) | 插件 | 🟢 活跃 | TypeScript | 139 | Claude Code-style declarative permission rules for DeepSeek Harness: ordered allow/deny/ask rules… |
 | [Aria](https://github.com/dqsjqian/Aria) | 插件 | 🟢 活跃 | C++ | 138 | 让每个人都能创造自己的软件。Aria 是 C++23 跨平台应用框架，命令行、桌面、移动端和 Web 共享同一套业务逻辑。 \| Build software of your own. Aria… |
 | [dsh-auto-memory](https://github.com/AskTheWay/dsh-auto-memory) | 插件 | 🟢 活跃 | TypeScript | 137 | Trustworthy memory for DeepSeek Harness — 4-state trust machine, evidence chains, audited injecti… |
 | [DSH-to-Figma](https://github.com/Duoasa/DSH-to-Figma) | 插件 | 🟡 关注 | JavaScript | 134 | 让 DSH 等 Agent 用自然语言读取、创建和编辑 Figma 设计，支持组件与变量、原生动效、截图与素材导出，并提供能力检测、文件重连和内置指南。本地模式不消耗官方 Figma MCP 调… |
@@ -1405,15 +1404,15 @@
 | [local-shell-mcp](https://github.com/fwerkor/local-shell-mcp) | 插件 | 🟢 活跃 | Python | 124 | Enables LLM to use a cli environment. |
 | [dsh-watcher](https://github.com/aa2246740/dsh-watcher) | 插件 | 🟢 活跃 | JavaScript | 123 | Read-only Agent work-path observer for DeepSeek Harness |
 | [dsh-douyin-agent](https://github.com/LockyBee/dsh-douyin-agent) | 插件 | 🟢 活跃 | JavaScript | 121 | DSH 原生抖音助手：有限自主观看、共享人格与兴趣记忆、原生设置和观看日报。 |
-| [dsh-market-pro](https://github.com/bruc3van/dsh-market-pro) | 插件 | 🟢 活跃 | TypeScript | 117 | DSH（DeepSeek Harness）AI 原生插件市场：30,000+ 核实插件、500 精选技能与 500 精选 MCP，内置 /market-pro AI 选型与安全审查。Agent-… |
+| [dsh-market-pro](https://github.com/bruc3van/dsh-market-pro) | 插件 | 🟢 活跃 | TypeScript | 119 | DSH（DeepSeek Harness）AI 原生插件市场：30,000+ 核实插件、500 精选技能与 500 精选 MCP，内置 /market-pro AI 选型与安全审查。Agent-… |
 | [dsh-sweeper](https://github.com/Dushiqi1987/dsh-sweeper) | 插件 | 🟢 活跃 | JavaScript | 116 | DSH plugin: audit and safely clean up what tool execution leaves behind in your sessions. Report-… |
 | [dsh-session-manager](https://github.com/dream12347/dsh-session-manager) | 插件 | 🟠 放缓 | TypeScript | 115 | DSH 会话管理插件：删除（回收站恢复/彻底清除）、统计、继续/暂停、打开日志目录、对话顶部抽屉、工作区分组与排序、上下文压缩阈值设置。DSH session manager: delete w… |
+| [dxkjailbreak](https://github.com/pugyy/dxkjailbreak) | 插件 | 🟢 活跃 | JavaScript | 114 | DSH 破甲 for DeepSeek Harness — armor prompt override, request boundary layer, host adapter layer, … |
 | [causal-memory](https://github.com/JingxuanC/causal-memory) | 插件 | 🟡 关注 | Rust | 113 | Causal memory layer for AI agents — MCP server that records decision→outcome relationships. Survi… |
 | [dsh-bots](https://github.com/kadaliao/dsh-bots) | 插件 | 🟢 活跃 | JavaScript | 113 | Bots for DeepSeek Harness: Grok-style bot teams, each bot with its own persona, model, skills and… |
 | [dsh-llm-workbuddy](https://github.com/Axiaohungry/dsh-llm-workbuddy) | 插件 | 🟢 活跃 | JavaScript | 111 | 在deepseek harness中使用workbuddy api，因为公司只提供workbuddy积分 |
 | [dsh-turn-delete](https://github.com/hanshenmesen/dsh-turn-delete) | 插件 | 🟠 放缓 | TypeScript | 111 | Delete one complete turn from a DeepSeek Harness session without deleting the session |
 | [asd-ste100-skill-zh](https://github.com/lemonhall/asd-ste100-skill-zh) | 技能 | 🟢 活跃 | Python | 111 | 受控中文技术写作技能：ASD-STE100 的中文对应物，含 stdlib-only 确定性 linter。Controlled Chinese technical writing skill … |
-| [dxkjailbreak](https://github.com/pugyy/dxkjailbreak) | 插件 | 🟢 活跃 | JavaScript | 111 | DSH 破甲 for DeepSeek Harness — armor prompt override, request boundary layer, host adapter layer, … |
 | [tokenbank](https://github.com/wink-run/tokenbank) | 插件 | 🟢 活跃 | JavaScript | 111 | Token Bank — the local LLM gateway that sits between your AI agents and every provider.  Know whe… |
 | [KimiX](https://github.com/Sikao-Engine/KimiX) | 插件 | 🟢 活跃 | Python | 110 | The next-gen lightweight coding agent cli |
 | [AIBanlv-Bot](https://github.com/AIBanlv/AIBanlv-Bot) | 插件 | 🟡 关注 | Java | 108 | AIBanlv Bot — An Open-Source AI Agent with a Face. |
@@ -1432,7 +1431,7 @@
 | [dsh-prime-memory](https://github.com/drscrewdriver/dsh-prime-memory) | 插件 | 🟢 活跃 | TypeScript | 98 | — |
 | [dsh-maze](https://github.com/lamost423/dsh-maze) | 插件 | 🟠 放缓 | TypeScript | 98 | DeepSeek Harness 的执行迷宫——看 Agent 真实怎么干活：迷宫时间轴 · 数据轨道 · 确定性执行分析 · 多会话对比 \| The execution maze for D… |
 | [Sage-Med-Harness](https://github.com/uni-medical/Sage-Med-Harness) | 插件 | 🟢 活跃 | JavaScript | 98 | An open component ecosystem for medical AI agents: discover capabilities, build agents, improve t… |
-| [DSH-SW-and-CAD](https://github.com/fyjgtddco/DSH-SW-and-CAD) | 插件 | 🟢 活跃 | Python | 97 | 将你的DeepSeek Harenss变成一个专业级的从设计方案到建模到仿真的工程Agent，并且完全免费。（只支持原版dsh，不支持第三方改版Agent，如DSH go)           … |
+| [DSH-SW-and-CAD](https://github.com/fyjgtddco/DSH-SW-and-CAD) | 插件 | 🟢 活跃 | Python | 96 | 将你的DeepSeek Harenss变成一个专业级的从设计方案到建模到仿真的工程Agent，并且完全免费。（只支持原版dsh，不支持第三方改版Agent，如DSH go)           … |
 | [dsh-pua](https://github.com/MichengAI/dsh-pua) | 插件 | 🟢 活跃 | TypeScript | 94 | 为 Agent 提供任务推进提示、角色风格、全局与会话配置，以及基于验收结果继续执行的 Loop |
 | [dsh-more-agents](https://github.com/jingyi0605/dsh-more-agents) | 插件 | 🟢 活跃 | TypeScript | 93 | 把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面。 |
 | [jevcore](https://github.com/PerryLink/jevcore) | 插件 | 🟢 活跃 | TypeScript | 93 | TypeSafe Jev for DeepSeek Harness, the Model Context Protocol, and plain Node: typed judgments in… |
@@ -1475,11 +1474,11 @@
 | [mstar-harness](https://github.com/btspoony/mstar-harness) | 插件 | 🟢 活跃 | TypeScript | 74 | Skill 驱动的 Harness/Loop 工程工作流插件 |
 | [dsh-novel-forge](https://github.com/huangziyuan-general/dsh-novel-forge) | 插件 | 🟢 活跃 | JavaScript | 74 | AI 写长篇的四个死法：设定崩、看不见前文、水文超字数、满屏 AI 味——这个插件全用代码堵死。细纲不批准就不给写章，设定改值直接拒绝，重复句段机审拦下，八维去 AI 味扫描零 token。右侧… |
 | [Oxrail](https://github.com/regrevia/Oxrail) | 插件 | 🟢 活跃 | TypeScript | 74 | Strong agent. Short leash |
+| [dsh-damping](https://github.com/ParsonByte/dsh-damping) | 插件 | 🟢 活跃 | TypeScript | 73 | DamPing (星澜) is a DeepSeek Harness UI and context workbench plugin with model and reasoning contr… |
 | [dsh-doyourweb](https://github.com/SheepofSheep/dsh-doyourweb) | 插件 | 🟢 活跃 | JavaScript | 73 | Reference and control existing Chrome and Edge tabs from DeepSeek Harness (DSH plugin + companion… |
 | [dsh-ponytail](https://github.com/Wenaixi/dsh-ponytail) | 插件 | 🟢 活跃 | JavaScript | 73 | DeepSeek Harness plugin: DietrichGebert/ponytail lazy senior mode & 7-rung ladder port, 6 skills … |
 | [dsh-chinese-traditional-wisdom-skill](https://github.com/dhicoc/dsh-chinese-traditional-wisdom-skill) | 技能 | 🟢 活跃 | TypeScript | 72 | 中华传统智慧（玄枢）AI Agent 技能包的 DeepSeek Harness（dsh）Cordis 插件：八字/紫微/六爻/梅花/奇门/风水/五运六气/体质全融合，本地确定性引擎 + 可视化… |
 | [huaweicloud-devkit](https://github.com/huaweicloud/huaweicloud-devkit) | 插件 | 🟢 活跃 | TypeScript | 72 | Official Huawei Cloud plugin for AI agents — skills, MCP tools, safety guardrails, and cloud sand… |
-| [dsh-damping](https://github.com/ParsonByte/dsh-damping) | 插件 | 🟢 活跃 | TypeScript | 72 | DamPing (星澜) is a DeepSeek Harness UI and context workbench plugin with model and reasoning contr… |
 | [BioDSH](https://github.com/sagirimo/BioDSH) | 插件 | 🟡 关注 | Python | 70 | The bioinformatics agent desktop for clinicians and wet-lab scientists — built on DeepSeek Harnes… |
 | [dsh-session-unfold](https://github.com/Yornii/dsh-session-unfold) | 插件 | 🟡 关注 | JavaScript | 70 | A DSH plugin: It unfolds all conversations into a simple card format, eliminating the need to swi… |
 | [PatentRadar](https://github.com/yuc16/PatentRadar) | 插件 | 🟠 放缓 | Python | 70 | 专利侵权分析系统 —— 输入专利公开号，产出竞品侵权分析报告；同时打包成 skill，可被任意 agent（dsh, codex, claudecode 等） 调用。 |
@@ -1509,9 +1508,9 @@
 | [dsh-im-companion](https://github.com/FeatherHunter/dsh-im-companion) | 插件 | 🟡 关注 | TypeScript | 58 | 🤖dsh-im-companion：以助理和家的概念增强 dsh-im——哪个工作区有助理在管、在不在线尽收眼底，搬家拖一下就行。 |
 | [dsh-session-delete](https://github.com/xohmai/dsh-session-delete) | 插件 | 🟢 活跃 | JavaScript | 58 | DeepSeek Harness 会话删除插件：设置页管理归档会话，真正删除磁盘日志（回收站可还原）+ 批量清理——官方归档只隐藏不删盘，这里补上。 |
 | [dsh-realman-studio](https://github.com/liangdabiao/dsh-realman-studio) | 插件 | 🟡 关注 | JavaScript | 57 | 真人剧工坊：真人实拍质感 Seedance 短剧 dsh 插件（skill 快照+即梦官方 CLI 出图出片+跨集接力+机械事故安检）「真人实拍质感 Seedance 分镜」skill 搬进 D… |
+| [dsh-memory-bond](https://github.com/PersistentJZH/dsh-memory-bond) | 插件 | 🟢 活跃 | TypeScript | 57 | A plugin for DeepSeek Harness featuring local-first, layered long-term memory and a proactive AI … |
 | [dsh-phone](https://github.com/railgun0325/dsh-phone) | 插件 | 🟠 放缓 | JavaScript | 57 | 让 DeepSeek Harness 的 agent 跑在手机里，通过 Magisk root 原生操作安卓系统（截图/点击/滑动/开应用）+ 移动端布局 + WebView APK |
 | [dsh-workspace-explorer](https://github.com/tm5452/dsh-workspace-explorer) | 插件 | 🟢 活跃 | JavaScript | 57 | DeepSeek Harness 的跨平台资源管理器，适配 Windows、macOS 和 Linux，支持多标签文件浏览、独立预览窗口和本地 PDF、Office 预览。 |
-| [dsh-memory-bond](https://github.com/PersistentJZH/dsh-memory-bond) | 插件 | 🟢 活跃 | TypeScript | 56 | A plugin for DeepSeek Harness featuring local-first, layered long-term memory and a proactive AI … |
 | [dsh-skillhub](https://github.com/aa2246740/dsh-skillhub) | 技能 | 🟢 活跃 | JavaScript | 55 | DSH manager for user Skills already on disk in Agent home and DSH home |
 | [dsh-loop-guard](https://github.com/MrWeiCodes/dsh-loop-guard) | 插件 | 🟢 活跃 | JavaScript | 55 | 为 DeepSeek Harness（DSH）提供的思考循环守护插件：模型陷入「只想不做」的退化循环时自动打断并注入纠正提示，任务继续往下走，不必再手动中止 |
 | [tizhuang-agent-skills](https://github.com/weishao2/tizhuang-agent-skills) | 技能 | 🟡 关注 | HTML | 55 | 2000万+中小学K12真题题库 Skill：免费注册、免费抽题、教材/章节/知识点检索、练习测验与AI智能组卷。 |
@@ -1543,6 +1542,7 @@
 | [dsh-advisor](https://github.com/omdsh-dev/dsh-advisor) | 插件 | 🟢 活跃 | TypeScript | 46 | Advisor - Pair a second model that passively reviews each turn with notes and predicts your next … |
 | [dsh-office](https://github.com/copylee711/dsh-office) | 插件 | 🟢 活跃 | C# | 45 | DeepSeek Harness 插件：AI 直接在你打开的 Word / Excel / PowerPoint 里改文档，改动实时可见，可以一起编辑（Windows） |
 | [dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) | 插件 | 🟢 活跃 | JavaScript | 45 | Encrypted peer-to-peer mesh, phone PWA & Web Push, and host/client session sharing for DeepSeek H… |
+| [dsh-automation](https://github.com/MichengAI/dsh-automation) | 插件 | 🟢 活跃 | JavaScript | 44 | DSH Automation — 在独立 DSH Session 中按计划执行和管理编码任务 · Schedule and manage coding tasks in isolated DSH… |
 | [dsh-deep-research](https://github.com/omdsh-dev/dsh-deep-research) | 插件 | 🟠 放缓 | TypeScript | 35 | 自适应深度研究编排器（官方 workflow） |
 | [dsh-llm-fallbacks](https://github.com/omdsh-dev/dsh-llm-fallbacks) | 插件 | 🟢 活跃 | TypeScript | 29 | 基于角色的 LLM 重试与备用策略 |
 | [dsh-local-ai](https://github.com/PerryLink/dsh-local-ai) | 插件 | 🟢 活跃 | TypeScript | 29 | Ollama 本地模型接入：模型管理、健康检查、基于规则的本地路由与云端回退 |
@@ -1586,6 +1586,7 @@
 | [feiyu-chat-companion](https://github.com/AirPineApplea/feiyu-chat-companion) | 插件 | 🟡 关注 | JavaScript | 4 | 给 DeepSeek Harness 的桌面桌宠：一只住在屏幕上的鲸鱼娘，会自己开口、能右键问一句。一句话 0.1 分。 |
 | [dsh-qwenwork-connect](https://github.com/AlaIchhe/dsh-qwenwork-connect) | 插件 | 🟢 活跃 | TypeScript | 4 | 千问办公（QwenWork）的 DSH 模型提供方：device flow 登录、官方网关、支持工具调用 |
 | [OPC-Fellows](https://github.com/Alfred-Lau/OPC-Fellows) | 插件 | 🟢 活跃 | TypeScript | 4 | One workbench for a one-person company — every occupation is a member you talk to, and your busin… |
+| [dsh-prompt-optimizer](https://github.com/ALIve114514awa/dsh-prompt-optimizer) | 插件 | 🟠 放缓 | TypeScript | 4 | Guided prompt optimization for DeepSeek Harness: Harness AI and Codex, editable previews, and exp… |
 | [dsh-wb](https://github.com/AnAQwQ/dsh-wb) | 插件 | 🟠 放缓 | PowerShell | 4 | 把WorkBuddy强行兼容进DeepSeekHarness |
 | [dsh-model-hub](https://github.com/antonio-mastropaolo/dsh-model-hub) | 插件 | 🟡 关注 | JavaScript | 4 | DeepSeek Harness plugin: model hub. DSH-native sign-in (Claude, Codex, Copilot, OpenRouter, xAI, … |
 | [reverse-workbench-skill](https://github.com/Asaiuta/reverse-workbench-skill) | 技能 | 🟠 放缓 | PowerShell | 4 | — |
@@ -1756,7 +1757,6 @@
 | [dsh-prompt-prediction](https://github.com/QingJ01/dsh-prompt-prediction) | 插件 | 🟡 关注 | JavaScript | 4 | Next-prompt ghost text predictions for DeepSeek Harness; Tab or ArrowRight fills an editable draft. |
 | [dsh-agentapi](https://github.com/qiniu/dsh-agentapi) | 插件 | 🟡 关注 | JavaScript | 4 | The Qiniu AgentAPI plugin for DeepSeek Harness. Bring managed cloud agents, execution environment… |
 | [dsh-qoder-cloud-agents](https://github.com/QoderAI/dsh-qoder-cloud-agents) | 插件 | 🟢 活跃 | TypeScript | 4 | DeepSeek Harness plugin for running sessions and delegated tasks in Qoder Cloud Agents sandboxes,… |
-| [dsh-quirekit-md-editor](https://github.com/quirekit/dsh-quirekit-md-editor) | 插件 | 🟡 关注 | JavaScript | 4 | Edit Markdown where the agent writes it, and hand your comments back to the agent. |
 | [orbital-agents](https://github.com/Qulierm/orbital-agents) | 插件 | 🟠 放缓 | TypeScript | 4 | Paired Endeavour and Challenger agents for DeepSeek Harness. |
 | [dsh-commander](https://github.com/qwert702/dsh-commander) | 插件 | 🟠 放缓 | JavaScript | 4 | Commander for the DeepSeek Harness Web GUI: one conversation orchestrates others via <dsh-dispatc… |
 | [vibemeter](https://github.com/RangeKing/vibemeter) | 插件 | 🟠 放缓 | Rust | 4 | See what your agents are doing. Understand how you work together. |
@@ -1870,9 +1870,9 @@
 
 | 插件 | 类型 | 活跃 | 语言 | ⭐ | 说明 |
 |---|---|---|---|---|---|
-| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 插件 | 🟢 活跃 | TypeScript | 46807 | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, … |
-| [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | 插件 | 🟢 活跃 | TypeScript | 9310 | Claude Code 风格全屏交互终端：像素鲸鱼顶栏、思考流式展开、双击 Esc 回滚、上下文进度条 + TPS 仪表 |
-| [deepseek-design](https://github.com/Devin-AXIS/deepseek-design) | 插件 | 🟡 关注 | HTML | 2304 | Independent native Design (including PPT) and Video plugins for DeepSeek Harness. |
+| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 插件 | 🟢 活跃 | TypeScript | 46813 | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, … |
+| [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | 插件 | 🟢 活跃 | TypeScript | 9313 | Claude Code 风格全屏交互终端：像素鲸鱼顶栏、思考流式展开、双击 Esc 回滚、上下文进度条 + TPS 仪表 |
+| [deepseek-design](https://github.com/Devin-AXIS/deepseek-design) | 插件 | 🟡 关注 | HTML | 2307 | Independent native Design (including PPT) and Video plugins for DeepSeek Harness. |
 | [new-term-radar](https://github.com/zhuyansen/new-term-radar) | 插件 | 🟢 活跃 | Python | 2302 | Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face,… |
 | [dsh-modelgo-provider](https://github.com/modelgo/dsh-modelgo-provider) | 插件 | 🟢 活跃 | JavaScript | 787 | ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one… |
 | [awesome-deepseek-harness](https://github.com/libukai/awesome-deepseek-harness) | 插件 | 🟠 放缓 | — | 399 | DeepSeek Harness 终极指南：快速入门、资源推荐、精选插件与实用工具 ｜The Ultimate Guide to DeepSeek Harness: QuickStart, Re… |
@@ -1913,7 +1913,7 @@
 | [dsh-codearts](https://github.com/elegant01/dsh-codearts) | 插件 | 🟢 活跃 | TypeScript | 62 | dsh-plugin, 在DSH中使用华为codearts的积分，token, |
 | [dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub) | 插件 | 🟢 活跃 | JavaScript | 61 | ChatGPT Subscription - a DeepSeek Harness plugin: bind your ChatGPT account via official OAuth an… |
 | [dsh-locus-bridge](https://github.com/Kide-Lee/dsh-locus-bridge) | 插件 | 🟢 活跃 | JavaScript | 58 | DSH plugin acting as a Locus client for the Unity native broker (Win32 named pipe / Unix domain s… |
-| [dsh-short-video-studio](https://github.com/fengyungithub/dsh-short-video-studio) | 插件 | 🟢 活跃 | JavaScript | 56 | 基于deepseek harness和ComfyUI的AI视频创作工作台 |
+| [dsh-short-video-studio](https://github.com/fengyungithub/dsh-short-video-studio) | 插件 | 🟡 关注 | JavaScript | 56 | 基于deepseek harness和ComfyUI的AI视频创作工作台 |
 | [hn-cli](https://github.com/heartleo/hn-cli) | 插件 | 🟠 放缓 | Go | 55 | Blazing fast, Hacker News CLI (TUI)⚡ |
 | [dsh-gufa-code](https://github.com/liujiangnanchenjbguo/dsh-gufa-code) | 插件 | 🟢 活跃 | JavaScript | 55 | 古法编程 · AI 辅助 — DeepSeek Harness 的 VS Code 风格 IDE 模式插件（Monaco 编辑器 / Git / SSH / PTY 终端 / 官方会话停靠右侧） |
 | [dsh-open-in-vscode](https://github.com/omdsh-dev/dsh-open-in-vscode) | 插件 | 🟠 放缓 | JavaScript | 53 | 一键在 VS Code 中打开 DSH 工作区目录 |
@@ -1936,7 +1936,6 @@
 | [dsh-git-identity](https://github.com/LoserFox/dsh-git-identity) | 插件 | 🟠 放缓 | JavaScript | 6 | git 提交固定使用环境自身作者身份（优先 gh CLI 登录账号） |
 | [dsh-github-skills](https://github.com/Starfie1d1272/dsh-github-skills) | 技能 | 🟡 关注 | JavaScript | 5 | Skill 优先的 GitHub 工作流：PR 模板、分支策略等 GitHub 协作技能 |
 | [dsh-sandbox-tester](https://github.com/Sutera-Diffusus/dsh-sandbox-tester) | 插件 | 🟠 放缓 | JavaScript | 5 | DSH 进程隔离沙盒测试环境：用于安全验证插件行为 |
-| [dsh-inquiry](https://github.com/3xzn/dsh-inquiry) | 插件 | 🟢 活跃 | JavaScript | 4 | 问学 · Inquiry is a self-directed learning plugin for DeepSeek Harness. Follow your own questions a… |
 | [dsh-boo550wt-animation](https://github.com/456erddgr/dsh-boo550wt-animation) | 插件 | 🟡 关注 | JavaScript | 4 | 550W-style boot animation for DeepSeek Harness: play a video full-screen when DSH opens, and reve… |
 | [dsh-thinking-notifier](https://github.com/6-debug-6/dsh-thinking-notifier) | 插件 | 🟠 放缓 | JavaScript | 4 | A simple popup that can quickly show when Deepseek has finished thinking or is requesting permiss… |
 | [dsh-ollama-cloud](https://github.com/Asheblog/dsh-ollama-cloud) | 插件 | 🟢 活跃 | TypeScript | 4 | Ollama Cloud provider for DeepSeek Harness: one-click setup with per-model reasoning-effort contr… |
@@ -1968,6 +1967,7 @@
 | [dsh-model-group-fold](https://github.com/kuangry/dsh-model-group-fold) | 插件 | 🟢 活跃 | JavaScript | 4 | Fold provider groups in DeepSeek Harness model picker (Web plugin) |
 | [dsh-trust-check](https://github.com/liuwenji007/dsh-trust-check) | 插件 | 🟡 关注 | TypeScript | 4 | Static capability disclosure for DeepSeek Harness plugins — evidence-backed, zero-token, no safet… |
 | [DSH-appearance](https://github.com/LX-HMKK/DSH-appearance) | 插件 | 🟠 放缓 | JavaScript | 4 | 轻量的 DeepSeek Harness 字体与主题插件：中英文字体分开选，含 One Dark Pro / Dracula / Nord / GitHub / Catppuccin 五套官方色板预设 |
+| [kicad-guided-routing](https://github.com/Magica-Chen/kicad-guided-routing) | 插件 | 🟢 活跃 | Python | 4 | Guided KiCad PCB routing and verification for Codex, Claude Code and dsh. |
 | [dsh-forge](https://github.com/maxmilian/dsh-forge) | 插件 | 🟠 放缓 | TypeScript | 4 | DeepSeek Harness tools for self-hosted Gitea and Forgejo instances |
 | [dsh-git-change](https://github.com/melo7up/dsh-git-change) | 插件 | 🟢 活跃 | JavaScript | 4 | — |
 | [DSH-plugin-android-apk](https://github.com/memories-coder/DSH-plugin-android-apk) | 插件 | 🟠 放缓 | JavaScript | 4 | 用DSH帮你构建apk(Use dsh to help you build an APK) |
@@ -2008,7 +2008,7 @@
 
 | 插件 | 类型 | 活跃 | 语言 | ⭐ | 说明 |
 |---|---|---|---|---|---|
-| [op-studio](https://github.com/ZSeven-W/op-studio) | 插件 | 🟢 活跃 | Rust | 7859 | OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes … |
+| [op-studio](https://github.com/ZSeven-W/op-studio) | 插件 | 🟢 活跃 | Rust | 7863 | OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes … |
 | [dashi-taskboard](https://github.com/chuspeeism/dashi-taskboard) | 插件 | 🟡 关注 | JavaScript | 3610 | 现代化可灵活嵌入的任务面板，支持 Codex、DeepSeek Harness |
 | [oneclickvirt](https://github.com/oneclickvirt/oneclickvirt) | 插件 | 🟢 活跃 | Go | 392 | Universal Virtualization Management Platform   可扩展的通用虚拟化管理平台，支持 Proxmox VE / LXD (GPU) / Incus (G… |
 | [dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) | 插件 | 🟢 活跃 | JavaScript | 349 | 聊天记录导入 |
@@ -2079,14 +2079,14 @@
 
 | 插件 | 类型 | 活跃 | 语言 | ⭐ | 说明 |
 |---|---|---|---|---|---|
-| [dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | 工具 | 🟢 活跃 | TypeScript | 38096 | 为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。 |
-| [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 插件 | 🟢 活跃 | TypeScript | 37668 | Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server fo… |
-| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 教程 | 🟡 关注 | TypeScript | 27465 | Harness engineering beginner tutorial, from 0 to 1 |
+| [dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | 工具 | 🟢 活跃 | TypeScript | 38099 | 为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。 |
+| [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 插件 | 🟢 活跃 | TypeScript | 37669 | Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server fo… |
+| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 教程 | 🟡 关注 | TypeScript | 27472 | Harness engineering beginner tutorial, from 0 to 1 |
 | [dsh-desktop](https://github.com/dataelement/dsh-desktop) | 工具 | 🟢 活跃 | JavaScript | 21047 | DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版 |
-| [crossdesk](https://github.com/kunkundi/crossdesk) | 插件 | 🟢 活跃 | C++ | 14659 | A lightweight, cross-platform remote desktop software with support for Web Client access |
-| [EAC-Desktop](https://github.com/Ebony-Vinyl/EAC-Desktop) | 工具 | 🟡 关注 | JavaScript | 4130 | Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plu… |
+| [crossdesk](https://github.com/kunkundi/crossdesk) | 插件 | 🟢 活跃 | C++ | 14665 | A lightweight, cross-platform remote desktop software with support for Web Client access |
+| [EAC-Desktop](https://github.com/Ebony-Vinyl/EAC-Desktop) | 工具 | 🟡 关注 | JavaScript | 4131 | Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plu… |
 | [deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) | 工具 | 🟢 活跃 | Rust | 3723 | DSH Tauri 桌面版 \| Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Li… |
-| [helm-d](https://github.com/ADWMC/helm-d) | 插件 | 🟢 活跃 | JavaScript | 2062 | DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bu… |
+| [helm-d](https://github.com/ADWMC/helm-d) | 插件 | 🟢 活跃 | JavaScript | 2065 | DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bu… |
 | [EAC-Pack](https://github.com/Ebony-Vinyl/EAC-Pack) | 插件 | 🟡 关注 | JavaScript | 1561 | Embracing All Creation (Plugin Suite) — Dedicated to the Harmonious Coexistence of Hundreds of DS… |
 | [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 教程 | 🟡 关注 | HTML | 1069 | DSH 从 0 到 1 深度手册：安装、插件开发、性能调优、实测案例 |
 | [GLM-5.3-Flash-J-Space-Capability-Realization-Report](https://github.com/Tiger3807861189/GLM-5.3-Flash-J-Space-Capability-Realization-Report) | 插件 | 🟠 放缓 | — | 1016 | GLM-5.3-Flash × J-Space capability realization — benchmark presentation of the J-Space Cognition … |
@@ -2175,7 +2175,7 @@
 
 | 插件 | 类型 | 活跃 | 语言 | ⭐ | 说明 |
 |---|---|---|---|---|---|
-| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 合集 | 🟢 活跃 | JavaScript | 27004 | DeepSeek Harness 精选插件清单（awesome list） |
+| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 合集 | 🟢 活跃 | JavaScript | 27007 | DeepSeek Harness 精选插件清单（awesome list） |
 | [dsh-web](https://github.com/zhu1090093659/dsh-web) | 合集 | 🟢 活跃 | TypeScript | 10874 | DSH Web UI 插件与皮肤合集：任务面板、Git 图、右侧面板、移动端 UI、宠物、实时 Token 统计、皮肤中心 |
 | [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) | 合集 | 🟢 活跃 | Python | 1506 | DSH 插件兼容性雷达：每天自动扫描 286+ 候选，四维检查 + 运行级实测 |
 | [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 合集 | 🟢 活跃 | Python | 1455 | DSH 生态精选目录：插件、工具与基础设施 |
@@ -2197,16 +2197,16 @@
 
 | 插件 | 类型 | 活跃 | 语言 | ⭐ | 说明 |
 |---|---|---|---|---|---|
-| [rea](https://github.com/morluto/rea) | 项目 | 🟢 活跃 | TypeScript | 507719 | 用 Agent 逆向一切：从应用行为到原生二进制 |
-| [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 项目 | 🟢 活跃 | TypeScript | 298783 | DeepSeek Harness 官方仓库：Everything is a Plugin. |
-| [distilly](https://github.com/titanwings/distilly) | 项目 | 🟠 放缓 | Python | 27308 | 「同事」Skill：将离别化为温暖的数字生命 1.0 |
-| [iPolloWork](https://github.com/Devin-AXIS/iPolloWork) | 项目 | 🟢 活跃 | TypeScript | 7530 | 下一代开源 AI 工作台：自进化 Agent 运行时，集成 DSH 子代理 |
+| [rea](https://github.com/morluto/rea) | 项目 | 🟢 活跃 | TypeScript | 507888 | 用 Agent 逆向一切：从应用行为到原生二进制 |
+| [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 项目 | 🟢 活跃 | TypeScript | 298830 | DeepSeek Harness 官方仓库：Everything is a Plugin. |
+| [distilly](https://github.com/titanwings/distilly) | 项目 | 🟠 放缓 | Python | 27312 | 「同事」Skill：将离别化为温暖的数字生命 1.0 |
+| [iPolloWork](https://github.com/Devin-AXIS/iPolloWork) | 项目 | 🟢 活跃 | TypeScript | 7534 | 下一代开源 AI 工作台：自进化 Agent 运行时，集成 DSH 子代理 |
 | [OpenBiliClaw](https://github.com/whiteguo233/OpenBiliClaw) | 项目 | 🟢 活跃 | Python | 3957 | 本地优先的跨平台 AI 内容发现 Agent：B站、小红书、抖音、YouTube、X、知乎、Reddit |
 | [deeptide](https://github.com/paean-ai/deeptide) | 项目 | 🟠 放缓 | Rust | 1112 | DeepSeek 官方风格 Swift 原生 macOS 编程 Agent |
 | [phi](https://github.com/pulseaiclub/phi) | 项目 | 🟢 活跃 | Go | 1075 | 源自 Pi 的 Go 编码 Agent：子代理、hashline 编辑、权限门 |
+| [rea](https://github.com/binkljinokef/rea) | 项目 | 🟢 活跃 | Python | 500 | rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / m… |
 | [Abu-Cowork](https://github.com/PM-Shawn/Abu-Cowork) | 项目 | 🟢 活跃 | TypeScript | 428 | Claude Cowork 的开源替代：本地优先 AI Agent 桌面 |
 | [open-managed-agents](https://github.com/openma-ai/open-managed-agents) | 项目 | 🟢 活跃 | TypeScript | 403 | 开源 Claude Managed Agents API 实现与自托管 Agent 运行时 |
-| [rea](https://github.com/binkljinokef/rea) | 项目 | 🟢 活跃 | Python | 395 | rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / m… |
 | [openguardrails](https://github.com/openguardrails/openguardrails) | 项目 | 🟢 活跃 | TypeScript | 395 | AI Agent 安全与防护的厂商中立协议 + 中立基准评测 |
 | [harmony-next.skills](https://github.com/linhay/harmony-next.skills) | 项目 | 🟢 活跃 | Python | 382 | HarmonyOS NEXT (API 12+) 开发专家 Skill |
 | [jacobian](https://github.com/morluto/jacobian) | 项目 | 🟢 活跃 | Python | 381 | 面向 Agent 的纯数学工具：搜索例子与反例、证明辅助 |
