@@ -482,6 +482,12 @@
       "note": "自进化插件：会话内给 agent 长出/剪掉能力",
       "repo": "william-jin-cmu/dsh-evolve"
     },
+    "dsh-expert-panel": {
+      "category": "agent",
+      "note": "跨模型专家团：并行取证 → 交叉互审 → 可选终裁并下发指派单，硬性步数/时长收口，不预置阵容",
+      "repo": "veritaswiki/dsh-expert-panel",
+      "keep": true
+    },
     "dsh-explain": {
       "category": "agent",
       "note": "本地优先学习模式：跨会话全局学习线程、按来源讲解",
