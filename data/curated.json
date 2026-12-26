@@ -788,6 +788,12 @@
       "note": "DSH 壁纸插件",
       "repo": "gameswu/dsh-plugin-background"
     },
+    "dsh-plugin-bulkpublish": {
+      "category": "agent",
+      "note": "连接 BulkPublish MCP 服务器：在 15 个社交平台上起草、排期、发布和分析社交媒体帖子，管理媒体素材，处理收件箱会话与评论",
+      "repo": "bulkpublish/dsh-plugin-bulkpublish",
+      "keep": true
+    },
     "dsh-plugin-cost-tracker": {
       "category": "agent",
       "note": "Token 成本追踪",
