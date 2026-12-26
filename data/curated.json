@@ -1793,6 +1793,12 @@
       "category": "devtools",
       "note": "记录插件版本与 profile 配置快照，在 DSH 无法启动时通过独立恢复页回退到已知可用配置。",
       "keep": true
+    },
+    "dsh-mobile": {
+      "repo": "saya-ch/dsh-mobile",
+      "category": "webui",
+      "note": "开源 DSH 移动访问插件与 Android App，手机续上电脑端会话与工作区",
+      "keep": true
     }
   },
   "manual": [
