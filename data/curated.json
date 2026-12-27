@@ -1180,6 +1180,12 @@
       "note": "Ultra UI",
       "repo": "havingautism/dsh-ultra-ui"
     },
+    "dsh-undohaven": {
+      "category": "devtools",
+      "note": "非官方第三方备份插件：给 dsh 家目录做 AES-256-GCM 加密快照、版本升级前自动保留回滚点与换机迁移（含 CLI 与设置页状态视图；恢复在 dsh 退出后执行）",
+      "repo": "Antipas/undohaven",
+      "keep": true
+    },
     "dsh-verify": {
       "repo": "263311487-ux/dsh-verify",
       "category": "browser",
