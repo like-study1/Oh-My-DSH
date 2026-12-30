@@ -1793,6 +1793,12 @@
       "category": "devtools",
       "note": "记录插件版本与 profile 配置快照，在 DSH 无法启动时通过独立恢复页回退到已知可用配置。",
       "keep": true
+    },
+    "dsh-auto-context": {
+      "category": "agent",
+      "note": "完全自动、交给 AI 的上下文精简（无界面）：自动精简、旧轮次自动归档并提炼结构化信息库",
+      "repo": "ASD-2233996/dsh-auto-context",
+      "keep": true
     }
   },
   "manual": [
