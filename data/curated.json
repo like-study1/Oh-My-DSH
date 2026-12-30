@@ -1890,6 +1890,11 @@
       "repo": "akqwpeter-prog/dsh-media-skills",
       "category": "vision",
       "note": "免费视觉与图像生成技能：粘贴图片即可识图"
+    },
+    {
+      "repo": "sqxy090123/dsh-append-instant-request",
+      "category": "agent",
+      "note": "保留工具阶段排队消息，将用户点击立即发送的消息按顺序合并为追加信息上下文注入，在下一步模型请求前送达"
     }
   ]
 }
