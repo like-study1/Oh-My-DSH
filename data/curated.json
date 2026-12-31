@@ -277,6 +277,12 @@
       "note": "Codex 风格 @文件 引用：工作区文件搜索与引用",
       "repo": "omdsh-dev/dsh-at-file"
     },
+    "dsh-attention-center": {
+      "category": "webui",
+      "note": "注意力中心：提醒、会话待办与未读会话聚合到头部铃铛和侧边栏入口",
+      "repo": "zuoyunlai/dsh-attention-center",
+      "keep": true
+    },
     "dsh-auto-blame": {
       "category": "code",
       "note": "自动 blame",
