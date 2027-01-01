@@ -232,6 +232,12 @@
       "note": "原生 agent-tree token 预算插件",
       "repo": "vibeinging/dsh-agent-budget"
     },
+    "dsh-agent-replay": {
+      "category": "webui",
+      "note": "在 DSH Web 内回放会话并导出脱敏的独立交互 HTML，用于文档、演示和问题反馈；含 Codex/OpenAI 协助披露，自动脱敏后仍需人工检查",
+      "repo": "forrestsweet/dsh-agent-replay",
+      "keep": true
+    },
     "dsh-agent-rp": {
       "category": "agent",
       "note": "SillyTavern 迁移与下一代 Agent RP",
