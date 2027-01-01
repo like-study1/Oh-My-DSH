@@ -88,15 +88,31 @@ footer a{color:var(--cyan)}
 </footer>
 
 <script>
+// Ignore spacing at Han/Latin boundaries, keeping spaces between English words.
+function mixedText(s){
+  return s.replace(/([a-z0-9])\s+(?=\p{Script=Han})/gu,'$1')
+          .replace(/(\p{Script=Han})\s+(?=[a-z0-9])/gu,'$1');
+}
+function repoKey(s){return s.replace(/[\s_]+/g,'-')}
+const cards=Array.from(document.querySelectorAll('.card'),card=>{
+  const text=card.dataset.q;
+  // The generator puts owner/repo before the description. Keep aliases local to that name.
+  const repo=text.split(' ',1)[0];
+  return {card,text,mixed:mixedText(text),repo,alias:repoKey(repo)};
+});
 let cat='all';
 function filterCat(c){cat=c;document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('on',b.dataset.cat===c));render()}
 document.getElementById('q').addEventListener('input',render);
 function render(){
   const q=document.getElementById('q').value.trim().toLowerCase();
+  const mixedQuery=mixedText(q);
+  const scoped=q.startsWith('@')?q.slice(1):'';
+  const name=/\s/.test(q)?repoKey(q):'';
   let shown=0;
-  document.querySelectorAll('.card').forEach(card=>{
+  cards.forEach(({card,text,mixed,repo,alias})=>{
     const okCat=cat==='all'||card.dataset.cat===cat;
-    const okQ=!q||card.dataset.q.includes(q);
+    const okQ=!q||text.includes(q)||mixed.includes(mixedQuery)||
+      repo===scoped||(name&&alias.includes(name));
     card.style.display=okCat&&okQ?'':'none';
     if(okCat&&okQ)shown++;
   });
