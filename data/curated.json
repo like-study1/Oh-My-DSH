@@ -912,6 +912,12 @@
       "note": "跨工具会话互通：显示 opencode/Claude Code/Antigravity 历史会话",
       "repo": "Asaiuta/dsh-session-hub"
     },
+    "dsh-session-plugin-picker": {
+      "category": "devtools",
+      "note": "会话级工具开关：每个会话自己决定模型能看到哪些工具，按能力包分组勾选，不改 profile 也不影响其它会话；支持给子代理按需派工具与新会话一次性预设",
+      "repo": "yichen-x32/dsh-session-plugin-picker",
+      "keep": true
+    },
     "dsh-session-repair-skill": {
       "category": "data",
       "note": "检测并修复损坏的会话历史日志",
