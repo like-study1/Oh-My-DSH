@@ -1289,6 +1289,12 @@
       "note": "实时工作状态行：俏皮思考文案、运行中的工具、回合总结",
       "repo": "ccch1mneyyy/dsh-working-activity"
     },
+    "dsh-workspace-tidy": {
+      "category": "devtools",
+      "keep": true,
+      "note": "工作区防乱丢与随建随清理：拦截/登记 AI 模型在工作区新建的临时文件，并在回合结束或会话销毁时自动清理",
+      "repo": "yichen-x32/dsh"
+    },
     "dsh-worktree": {
       "repo": "alpacachen/dsh-worktree",
       "category": "code",
