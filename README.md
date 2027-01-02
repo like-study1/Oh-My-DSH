@@ -26,26 +26,26 @@ DeepSeek Harness（以下简称 DSH）是由深度求索（DeepSeek AI）开源�
 ## 三、生态统计
 
 <!-- OMD:stats:START -->
-截至 2027-01-02 06:16（北京时间），本目录收录精选插件 **2139** 个，监测生态仓库 **2000** 个，累计获得 Star **2559822**。
+截至 2027-01-02 14:19（北京时间），本目录收录精选插件 **2140** 个，监测生态仓库 **2000** 个，累计获得 Star **2562216**。
 
 ### 精选插件十强
 
 | 序号 | 插件 | Star | 类型 | 说明 |
 |---|---|---|---|---|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 519373 | 项目 | 用 Agent 逆向一切：从应用行为到原生二进制 |
-| 2 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 303724 | 项目 | DeepSeek Harness 官方仓库：Everything is a Plugin. |
-| 3 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 114338 | 渠道 | The 1st Collaborative AI Design Agent Workspace. Local-first and op… |
-| 4 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 104149 | 插件 | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI … |
-| 5 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 89335 | 技能 | The #1 agentic social search engine. AI agent skill that researches… |
-| 6 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 88726 | 插件 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手… |
-| 7 | [tw93/Mole](https://github.com/tw93/Mole) | 79616 | 插件 | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, a… |
-| 8 | [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | 47112 | 插件 | A one-of-a-kind resume builder that keeps your privacy in mind. Com… |
-| 9 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 44366 | 插件 | Self-evolving Context Database for AI Agents. Unify Agent Memory, K… |
-| 10 | [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 41747 | 技能 | 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone th… |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 519792 | 项目 | 用 Agent 逆向一切：从应用行为到原生二进制 |
+| 2 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 303863 | 项目 | DeepSeek Harness 官方仓库：Everything is a Plugin. |
+| 3 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 114365 | 渠道 | The 1st Collaborative AI Design Agent Workspace. Local-first and op… |
+| 4 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 104252 | 插件 | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI … |
+| 5 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 89386 | 技能 | The #1 agentic social search engine. AI agent skill that researches… |
+| 6 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 89098 | 插件 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手… |
+| 7 | [tw93/Mole](https://github.com/tw93/Mole) | 79633 | 插件 | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, a… |
+| 8 | [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | 47114 | 插件 | A one-of-a-kind resume builder that keeps your privacy in mind. Com… |
+| 9 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 44373 | 插件 | Self-evolving Context Database for AI Agents. Unify Agent Memory, K… |
+| 10 | [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 41767 | 技能 | 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone th… |
 
 ### 分类构成
 
-`消息通讯 244` · `视觉与多模态 115` · `浏览器与网络 131` · `Web UI 增强 527` · `皮肤与娱乐 159` · `Agent 能力 637` · `编码开发 122` · `文件与数据 70` · `开发工具与教程 90` · `精选合集与发行版 15` · `生态项目 29`
+`消息通讯 243` · `视觉与多模态 115` · `浏览器与网络 130` · `Web UI 增强 527` · `皮肤与娱乐 160` · `Agent 能力 637` · `编码开发 123` · `文件与数据 71` · `开发工具与教程 90` · `精选合集与发行版 15` · `生态项目 29`
 
 <!-- OMD:stats:END -->
 
